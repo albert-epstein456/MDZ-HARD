@@ -56,12 +56,13 @@
 	const style = document.createElement("style");
 	style.id = "modloader-styles";
 	style.textContent = `
+		/* MDZ glass theme (matches c2injt toolkit) */
 		#modloader-container {
 			position: fixed;
 			inset: 0;
 			pointer-events: none;
 			z-index: 999999;
-			font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace;
+			font-family: sans-serif;
 			user-select: none;
 			transition: opacity 0.3s ease;
 		}
@@ -95,17 +96,16 @@
 			align-items: center;
 			justify-content: center;
 			transition: transform 0.1s ease, opacity 0.2s ease;
+			user-select: none
+			-webkit-user-select: none;
+			-webkit-tap-highlight-color: transparent;
 		}
 		#modloader-toggle-trigger:active,
 		#modloader-toggle-trigger.pressed {
 			background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(images/menu_btn_wood-sheet0.png);
 		}
-		#modloader-container:has(#modloader-window.open) #modloader-toggle-trigger {
-			pointer-events: none !important;
-			opacity: 0.5;
-		}
 
-		/* --- Main window --- */
+		/* --- Main window (glass panel) --- */
 		#modloader-window {
 			position: fixed;
 			top: 78px;
@@ -114,13 +114,13 @@
 			max-width: calc(100vw - 32px);
 			max-height: calc(100vh - 94px);
 			max-height: calc(100dvh - 94px);
-			background: rgba(15, 19, 25, 0.92);
-			border: 1px solid rgba(148, 163, 184, 0.25);
+			background: rgba(20, 30, 40, 0.65);
+			border: 1px solid rgba(255, 255, 255, 0.2);
 			border-radius: 12px;
-			box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 1px rgba(255, 255, 255, 0.1);
-			backdrop-filter: blur(14px);
-			-webkit-backdrop-filter: blur(14px);
-			color: #f1f5f9;
+			box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(255, 255, 255, 0.1);
+			backdrop-filter: blur(20px);
+			-webkit-backdrop-filter: blur(20px);
+			color: #fff;
 			display: flex;
 			flex-direction: column;
 			overflow: hidden;
@@ -146,8 +146,9 @@
 			align-items: center;
 			justify-content: flex-end;
 			padding: 10px 14px;
-			background: rgba(30, 41, 59, 0.65);
-			border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+			background: rgba(0, 255, 255, 0.15);
+			border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+			border-radius: 12px 12px 0 0;
 			pointer-events: auto;
 		}
 
@@ -157,15 +158,16 @@
 			transform: translateX(-50%);
 			font-size: 13px;
 			font-weight: 700;
-			letter-spacing: 0.6px;
-			color: #38bdf8;
+			letter-spacing: 1px;
+			color: #0ff;
+			text-shadow: 1px 1px 2px #000;
 			white-space: nowrap;
 		}
 
 		.modloader-window-close {
 			background: transparent;
 			border: none;
-			color: #94a3b8;
+			color: #f77;
 			font-size: 16px;
 			cursor: pointer;
 			padding: 2px 6px;
@@ -187,8 +189,8 @@
 			overflow-y: auto;
 		}
 		.modloader-window-card {
-			background: rgba(30, 41, 59, 0.45);
-			border: 1px solid rgba(148, 163, 184, 0.12);
+			background: rgba(0, 0, 0, 0.25);
+			border: 1px solid rgba(255, 255, 255, 0.12);
 			border-radius: 8px;
 			padding: 10px;
 			display: flex;
@@ -200,75 +202,101 @@
 			justify-content: space-between;
 			align-items: center;
 		}
-		.modloader-window-label { color: #94a3b8; }
+		.modloader-window-label { color: #ccc; }
 		.modloader-window-val {
 			font-weight: 600;
-			color: #e2e8f0;
+			color: #fff;
 		}
+
+		/* --- Glass buttons --- */
+		.modloader-window-btn-add,
+		.modloader-window-btn-save,
+		.modloader-window-btn-reset,
+		.modloader-window-btn-cancel {
+			padding: 9px 12px;
+			border-radius: 6px;
+			font-weight: 700;
+			font-size: 11px;
+			letter-spacing: 0.5px;
+			cursor: pointer;
+			text-shadow: 1px 1px 2px #000;
+			transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
+		}
+		.modloader-window-btn-add,
+		.modloader-window-btn-save,
+		.modloader-window-btn-reset {
+			flex-shrink: 0;
+			width: 100%;
+		}
+		.modloader-window-btn-add:active,
+		.modloader-window-btn-save:active,
+		.modloader-window-btn-reset:active,
+		.modloader-window-btn-cancel:active { transform: scale(0.98); }
 
 		.modloader-window-btn-add {
-			flex-shrink: 0;
-			width: 100%;
-			padding: 9px 12px;
-			border-radius: 6px;
-			border: 1px solid rgba(56, 210, 248, 0.35);
-			background: rgba(56, 210, 248, 0.15);
-			color: rgb(56, 210, 248);
-			font-weight: 700;
-			font-size: 11px;
-			letter-spacing: 0.5px;
-			cursor: pointer;
-			transition: background 0.15s ease, transform 0.1s ease;
+			border: 1px solid rgba(0, 255, 255, 0.35);
+			background: rgba(0, 255, 255, 0.15);
+			color: #0ff;
 		}
-		.modloader-window-btn-add:hover { background: rgba(56, 210, 248, 0.25); }
-		.modloader-window-btn-add:active { transform: scale(0.98); }
+		.modloader-window-btn-add:hover {
+			background: rgba(0, 255, 255, 0.3);
+			border-color: #0ff;
+			box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+		}
 
 		.modloader-window-btn-save {
-			flex-shrink: 0;
-			width: 100%;
-			padding: 9px 12px;
-			border-radius: 6px;
-			border: 1px solid rgba(72, 248, 56, 0.35);
-			background: rgba(72, 248, 56, 0.15);
-			color: rgb(72, 248, 56);
-			font-weight: 700;
-			font-size: 11px;
-			letter-spacing: 0.5px;
-			cursor: pointer;
-			transition: background 0.15s ease, transform 0.1s ease;
+			border: 1px solid rgba(0, 255, 0, 0.35);
+			background: rgba(0, 255, 0, 0.12);
+			color: #0f0;
 		}
-		.modloader-window-btn-save:hover { background: rgba(72, 248, 56, 0.25); }
-		.modloader-window-btn-save:active { transform: scale(0.98); }
+		.modloader-window-btn-save:hover {
+			background: rgba(0, 255, 0, 0.25);
+			border-color: #0f0;
+			box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+		}
 		.modloader-window-btn-save:disabled {
 			opacity: 0.4;
 			cursor: not-allowed;
 		}
-		.modloader-window-btn-save:disabled:hover { background: rgba(72, 248, 56, 0.15); }
+		.modloader-window-btn-save:disabled:hover {
+			background: rgba(0, 255, 0, 0.12);
+			border-color: rgba(0, 255, 0, 0.35);
+			box-shadow: none;
+		}
 		.modloader-window-btn-save:disabled:active { transform: none; }
 
 		.modloader-window-btn-reset {
-			flex-shrink: 0;
-			width: 100%;
-			padding: 9px 12px;
-			border-radius: 6px;
-			border: 1px solid rgba(248, 56, 56, 0.35);
-			background: rgba(248, 56, 56, 0.15);
-			color: #f83838;
-			font-weight: 700;
-			font-size: 11px;
-			letter-spacing: 0.5px;
-			cursor: pointer;
-			transition: background 0.15s ease, transform 0.1s ease;
+			border: 1px solid rgba(255, 85, 85, 0.4);
+			background: rgba(255, 85, 85, 0.12);
+			color: #f55;
 		}
-		.modloader-window-btn-reset:hover { background: rgba(248, 56, 56, 0.25); }
-		.modloader-window-btn-reset:active { transform: scale(0.98); }
+		.modloader-window-btn-reset:hover {
+			background: rgba(255, 85, 85, 0.25);
+			border-color: #f55;
+			box-shadow: 0 0 10px rgba(255, 85, 85, 0.3);
+		}
 		.modloader-window-btn-reset:disabled {
 			opacity: 0.4;
 			cursor: not-allowed;
 		}
-		.modloader-window-btn-reset:disabled:hover { background: rgba(248, 56, 56, 0.15); }
+		.modloader-window-btn-reset:disabled:hover {
+			background: rgba(255, 85, 85, 0.12);
+			border-color: rgba(255, 85, 85, 0.4);
+			box-shadow: none;
+		}
 		.modloader-window-btn-reset:disabled:active { transform: none; }
 
+		.modloader-window-btn-cancel {
+			border: 1px solid rgba(255, 255, 255, 0.25);
+			background: rgba(255, 255, 255, 0.1);
+			color: #fff;
+		}
+		.modloader-window-btn-cancel:hover {
+			background: rgba(255, 255, 255, 0.2);
+			border-color: rgba(255, 255, 255, 0.5);
+		}
+
+		/* --- Mod list --- */
 		#modloader-window-status-card {
 			flex: 1 1 auto;
 			height: 200px;
@@ -278,24 +306,19 @@
 			overflow-y: auto;
 			overflow-x: hidden;
 			scrollbar-width: thin;
-			scrollbar-color: rgba(148, 163, 184, 0.5) rgba(0, 0, 0, 0.25);
+			scrollbar-color: rgba(0, 255, 255, 0.3) rgba(0, 0, 0, 0.1);
 		}
-		#modloader-window-status-card::-webkit-scrollbar { width: 8px; }
-		#modloader-window-status-card::-webkit-scrollbar-track {
-			background: rgba(0, 0, 0, 0.25);
-			border-radius: 4px;
+		#modloader-window ::-webkit-scrollbar { width: 6px; }
+		#modloader-window ::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.1); }
+		#modloader-window ::-webkit-scrollbar-thumb {
+			background: rgba(0, 255, 255, 0.3);
+			border-radius: 3px;
 		}
-		#modloader-window-status-card::-webkit-scrollbar-thumb {
-			background: rgba(148, 163, 184, 0.5);
-			border-radius: 4px;
-		}
-		#modloader-window-status-card::-webkit-scrollbar-thumb:hover {
-			background: rgba(148, 163, 184, 0.75);
-		}
+		#modloader-window ::-webkit-scrollbar-thumb:hover { background: rgba(0, 255, 255, 0.5); }
 		#modloader-window-status-card:empty::before {
 			content: "No mods added";
 			margin: auto;
-			color: #64748b;
+			color: #789;
 			font-size: 11px;
 		}
 
@@ -305,16 +328,21 @@
 			align-items: center;
 			gap: 8px;
 			padding: 8px;
-			background: rgba(15, 19, 25, 0.55);
-			border: 1px solid rgba(148, 163, 184, 0.18);
+			background: rgba(0, 0, 0, 0.3);
+			border: 1px solid rgba(255, 255, 255, 0.12);
 			border-radius: 6px;
+			transition: border-color 0.2s ease, background 0.2s ease;
+		}
+		.modloader-mod-box:hover {
+			border-color: rgba(0, 255, 255, 0.35);
+			background: rgba(0, 255, 255, 0.06);
 		}
 		.modloader-mod-check {
 			flex-shrink: 0;
 			width: 16px;
 			height: 16px;
 			margin: 0;
-			accent-color: rgb(72, 248, 56);
+			accent-color: #0ff;
 			cursor: pointer;
 		}
 
@@ -322,14 +350,15 @@
 		.modloader-mod-box.disabled { opacity: 0.45; }
 		.modloader-mod-name {
 			font-weight: 700;
-			color: #e2e8f0;
+			color: #fff;
 			font-size: 12px;
+			text-shadow: 1px 1px 2px #000;
 			white-space: nowrap;
 			overflow: hidden;
 			text-overflow: ellipsis;
 		}
 		.modloader-mod-desc {
-			color: #94a3b8;
+			color: #ccc;
 			font-size: 11px;
 			margin-top: 2px;
 			overflow: hidden;
@@ -342,32 +371,35 @@
 			gap: 4px;
 		}
 
-		.modloader-mod-edit {
-			padding: 6px 9px;
-			border-radius: 4px;
-			border: 1px solid rgba(56, 189, 248, 0.35);
-			background: rgba(56, 189, 248, 0.15);
-			color: #38bdf8;
-			font-weight: 700;
-			font-size: 11px;
-			line-height: 1;
-			cursor: pointer;
-		}
-		.modloader-mod-edit:hover { background: rgba(56, 189, 248, 0.25); }
-		.modloader-mod-edit:active { transform: scale(0.96); }
-
+		.modloader-mod-edit,
 		.modloader-mod-remove {
 			padding: 6px 9px;
 			border-radius: 4px;
-			border: 1px solid rgba(248, 56, 56, 0.35);
-			background: rgba(248, 56, 56, 0.15);
-			color: #f83838;
 			font-weight: 700;
 			font-size: 11px;
 			line-height: 1;
 			cursor: pointer;
+			transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease;
 		}
-		.modloader-mod-remove:hover { background: rgba(248, 56, 56, 0.25); }
+		.modloader-mod-edit {
+			border: 1px solid rgba(0, 255, 255, 0.35);
+			background: rgba(0, 255, 255, 0.15);
+			color: #0ff;
+		}
+		.modloader-mod-edit:hover {
+			background: rgba(0, 255, 255, 0.3);
+			box-shadow: 0 0 8px rgba(0, 255, 255, 0.3);
+		}
+		.modloader-mod-remove {
+			border: 1px solid rgba(255, 85, 85, 0.4);
+			background: rgba(255, 85, 85, 0.12);
+			color: #f55;
+		}
+		.modloader-mod-remove:hover {
+			background: rgba(255, 85, 85, 0.25);
+			box-shadow: 0 0 8px rgba(255, 85, 85, 0.3);
+		}
+		.modloader-mod-edit:active,
 		.modloader-mod-remove:active { transform: scale(0.96); }
 
 		/* --- Script add/edit window --- */
@@ -383,65 +415,78 @@
 		}
 		#modloader-window.adding .modloader-add-body { display: flex; }
 		.modloader-add-label {
-			color: #94a3b8;
+			color: #ccc;
 			font-weight: 700;
-			font-size: 11px;
-			letter-spacing: 0.4px;
+			font-size: 9px;
+			letter-spacing: 0.5px;
+			text-transform: uppercase;
+			text-shadow: 1px 1px 1px #000;
 			margin-top: 4px;
 		}
 		.modloader-add-field {
 			width: 100%;
 			box-sizing: border-box;
 			padding: 7px 9px;
-			border-radius: 6px;
-			border: 1px solid rgba(148, 163, 184, 0.3);
-			background: rgba(0, 0, 0, 0.35);
-			color: #e2e8f0;
+			border-radius: 4px;
+			border: 1px solid rgba(255, 255, 255, 0.2);
+			background: rgba(0, 0, 0, 0.4);
+			color: #0ff;
 			font-size: 12px;
+			font-weight: 700;
 			font-family: inherit;
 			outline: none;
 			user-select: text;
+			transition: border-color 0.2s ease, background 0.2s ease;
 		}
-		.modloader-add-field:focus { border-color: #38bdf8; }
-		.modloader-add-field.invalid { border-color: #f83838; }
+		.modloader-add-field:focus {
+			border-color: #0ff;
+			background: rgba(0, 0, 0, 0.6);
+		}
+		.modloader-add-field.invalid { border-color: #f55; }
 		textarea.modloader-add-field {
 			height: 110px;
 			min-height: 60px;
 			resize: vertical;
 			font-family: monospace;
+			font-weight: 400;
 		}
 		.modloader-add-file {
 			width: 100%;
 			box-sizing: border-box;
 			padding: 6px;
-			border-radius: 6px;
-			border: 1px solid rgba(148, 163, 184, 0.3);
-			background: rgba(0, 0, 0, 0.35);
-			color: #cbd5e1;
+			border-radius: 4px;
+			border: 1px solid rgba(255, 255, 255, 0.2);
+			background: rgba(0, 0, 0, 0.4);
+			color: #ccc;
 			font-size: 11px;
 			cursor: pointer;
 		}
 		.modloader-add-file::file-selector-button {
 			margin-right: 10px;
 			padding: 5px 10px;
-			border-radius: 4px;
-			border: 1px solid rgba(148, 163, 184, 0.35);
-			background: rgba(30, 41, 59, 0.9);
-			color: #e2e8f0;
+			border-radius: 6px;
+			border: 1px solid rgba(255, 255, 255, 0.25);
+			background: rgba(255, 255, 255, 0.1);
+			color: #fff;
 			font-weight: 700;
 			cursor: pointer;
+			transition: 0.2s;
 		}
-		.modloader-add-file.invalid { border-color: #f83838; }
+		.modloader-add-file::file-selector-button:hover {
+			background: rgba(0, 255, 255, 0.3);
+			border-color: #0ff;
+		}
+		.modloader-add-file.invalid { border-color: #f55; }
 		.modloader-add-info {
 			font-size: 11px;
-			color: #94a3b8;
+			color: #ccc;
 			line-height: 1.5;
 			word-break: break-all;
 		}
-		.modloader-add-info b { color: #e2e8f0; font-weight: 600; }
+		.modloader-add-info b { color: #0ff; font-weight: 600; }
 		.modloader-mod-script {
 			margin-top: 2px;
-			color: #64748b;
+			color: #789;
 			font-size: 10px;
 			font-family: monospace;
 			white-space: nowrap;
@@ -457,7 +502,9 @@
 			display: flex;
 			align-items: center;
 			justify-content: center;
-			background: rgba(0, 0, 0, 0.65);
+			background: rgba(0, 0, 0, 0.55);
+			backdrop-filter: blur(3px);
+			-webkit-backdrop-filter: blur(3px);
 			opacity: 0;
 			pointer-events: none;
 			transition: opacity 0.2s ease;
@@ -479,11 +526,13 @@
 			flex-direction: column;
 			gap: 14px;
 			font-size: 12px;
-			background: rgba(15, 19, 25, 0.96);
-			border: 1px solid rgba(148, 163, 184, 0.25);
+			background: rgba(20, 30, 40, 0.75);
+			backdrop-filter: blur(20px);
+			-webkit-backdrop-filter: blur(20px);
+			border: 1px solid rgba(255, 255, 255, 0.2);
 			border-radius: 12px;
-			box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65), 0 0 1px rgba(255, 255, 255, 0.1);
-			color: #f1f5f9;
+			box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(255, 255, 255, 0.1);
+			color: #fff;
 			transform: scale(0.96);
 			transition: transform 0.2s ease;
 		}
@@ -492,36 +541,23 @@
 			text-align: center;
 			font-size: 13px;
 			font-weight: 700;
-			letter-spacing: 0.6px;
-			color: #fbbf24;
+			letter-spacing: 1px;
+			color: #fc0;
+			text-shadow: 0 0 5px rgba(255, 204, 0, 0.5);
 		}
 		.modloader-warn-text {
 			text-align: center;
-			color: #e2e8f0;
+			color: #fff;
 			line-height: 1.5;
 		}
 		.modloader-warn-sub {
 			text-align: center;
-			color: #94a3b8;
+			color: #ccc;
 			font-size: 11px;
 			line-height: 1.5;
 		}
 		.modloader-warn-actions { display: flex; gap: 8px; }
 		.modloader-warn-actions button { flex: 1; width: auto; }
-		.modloader-window-btn-cancel {
-			padding: 9px 12px;
-			border-radius: 6px;
-			border: 1px solid rgba(148, 163, 184, 0.35);
-			background: rgba(148, 163, 184, 0.12);
-			color: #cbd5e1;
-			font-weight: 700;
-			font-size: 11px;
-			letter-spacing: 0.5px;
-			cursor: pointer;
-			transition: background 0.15s ease, transform 0.1s ease;
-		}
-		.modloader-window-btn-cancel:hover { background: rgba(148, 163, 184, 0.22); }
-		.modloader-window-btn-cancel:active { transform: scale(0.98); }
 
 		/* --- For small/mobile viewports --- */
 		@media (max-width: 480px), (max-height: 540px) {
@@ -529,8 +565,10 @@
 				top: 56px;
 				right: 12px;
 				width: calc(100vw - 24px);
+				height: calc(100vh - 90px);
+				height: calc(100dvh - 90px);
 				max-width: calc(100vw - 24px);
-				max-height: calc(100vh - 68px);
+				max-height: calc(100vh - 90px);
 				max-height: calc(100dvh - 68px);
 			}
 			.modloader-window-body,
@@ -539,11 +577,10 @@
 				gap: 8px;
 			}
 			#modloader-window-status-card {
-				height: auto;
-				max-height: 140px;
-			}
-			textarea.modloader-add-field {
-				height: 72px;
+				height: calc(100vh - 90px);
+				height: calc(100dvh - 90px);
+				max-height: calc(100vh - 90px);
+				max-height: calc(100dvh - 90px);
 			}
 		}
 	`;
