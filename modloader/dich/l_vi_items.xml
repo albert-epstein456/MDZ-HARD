@@ -1,0 +1,4229 @@
+<?xml version="1.0" ?>
+
+<list>
+
+<!--VẬT PHẨM TRONG TÚI-->
+
+<item>
+	<id>0</id>
+	<name></name>
+</item>
+
+<item>
+	<id>1</id>
+	<name>Đậu đóng hộp</name>
+</item>
+
+<item>
+	<id>2</id>
+	<name>Cá ngừ đóng hộp</name>
+</item>
+
+<item>
+	<id>3</id>
+	<name>Thịt lợn đóng hộp</name>
+</item>
+
+<item>
+	<id>4</id>
+	<name>Gạo</name>
+</item>
+
+<item>
+	<id>5</id>
+	<name>Cà chua</name>
+</item>
+
+<item>
+	<id>6</id>
+	<name>Táo</name>
+</item>
+
+<item>
+	<id>7</id>
+	<name>Chuối</name>
+</item>
+
+<item>
+	<id>8</id>
+	<name>Pipsi</name>
+</item>
+
+<item>
+	<id>9</id>
+	<name>Spite</name>
+</item>
+
+<item>
+	<id>10</id>
+	<name>Kvas</name>
+</item>
+
+<item>
+	<id>11</id>
+	<name>Đạn 5.56x45</name>
+</item>
+
+<item>
+	<id>12</id>
+	<name>Đạn .45 ACP</name>
+</item>
+
+<item>
+	<id>13</id>
+	<name>Đạn 7.62x54R</name>
+</item>
+
+<item>
+	<id>14</id>
+	<name>Đạn 7.62x39</name>
+</item>
+
+<item>
+	<id>15</id>
+	<name>Đạn 5.45x39</name>
+</item>
+
+<item>
+	<id>16</id>
+	<name>Đạn .357 M</name>
+</item>
+
+<item>
+	<id>17</id>
+	<name>Đạn 12 Gauge</name>
+</item>
+
+<item>
+	<id>18</id>
+	<name>Băng gạc</name>
+</item>
+
+<item>
+	<id>19</id>
+	<name>Túi máu</name>
+</item>
+
+<item>
+	<id>20</id>
+	<name>Pháo sáng</name>
+</item>
+
+<item>
+	<id>21</id>
+	<name>Lựu đạn F1</name>
+</item>
+
+<item>
+	<id>22</id>
+	<name>Pin</name>
+</item>
+
+<item>
+	<id>23</id>
+	<name>Bộ dựng lửa trại</name>
+</item>
+
+<item>
+	<id>24</id>
+	<name>Bao diêm</name>
+</item>
+
+<item>
+	<id>25</id>
+	<name>Rượu Whiskey</name>
+</item>
+
+<item>
+	<id>26</id>
+	<name>Vải rách</name>
+</item>
+
+<item>
+	<id>27</id>
+	<name>Quả nam việt quất</name>
+</item>
+
+<item>
+	<id>28</id>
+	<name>Túi nước muối</name>
+</item>
+
+<item>
+	<id>29</id>
+	<name>Vitamin</name>
+</item>
+
+<item>
+	<id>30</id>
+	<name>Nota-Cola</name>
+</item>
+
+<item>
+	<id>31</id>
+	<name>Bí ngòi</name>
+</item>
+
+<item>
+	<id>32</id>
+	<name>Ớt chuông</name>
+</item>
+
+<item>
+	<id>33</id>
+	<name>Cam</name>
+</item>
+
+<item>
+	<id>34</id>
+	<name>Túi giữ nhiệt</name>
+</item>
+
+<item>
+	<id>35</id>
+	<name>Bộ dụng cụ may vá</name>
+</item>
+
+<item>
+	<id>36</id>
+	<name>Bộ vệ sinh súng</name>
+</item>
+
+<item>
+	<id>37</id>
+	<name>Gậy gỗ</name>
+</item>
+
+<item>
+	<id>38</id>
+	<name>Que gỗ</name>
+</item>
+
+<item>
+	<id>39</id>
+	<name>Băng dính</name>
+</item>
+
+<item>
+	<id>40</id>
+	<name>Bao bố</name>
+</item>
+
+<item>
+	<id>41</id>
+	<name>Dây thừng</name>
+</item>
+
+<item>
+	<id>42</id>
+	<name>Dao săn</name>
+</item>
+
+<item>
+	<id>43</id>
+	<name>Dao quân đội</name>
+</item>
+
+<item>
+	<id>44</id>
+	<name>Dao đồ tể</name>
+</item>
+
+<item>
+	<id>45</id>
+	<name>Adrenaline</name>
+</item>
+
+<item>
+	<id>46</id>
+	<name>Tetracycline</name>
+</item>
+
+<item>
+	<id>47</id>
+	<name>Gói hạt giống cà chua</name>
+</item>
+
+<item>
+	<id>48</id>
+	<name>Gói hạt giống ớt chuông</name>
+</item>
+
+<item>
+	<id>49</id>
+	<name>Báo cũ</name>
+</item>
+
+<item>
+	<id>50</id>
+	<name>Đống củi</name>
+</item>
+
+<item>
+	<id>51</id>
+	<name>Mũi tên tự chế</name>
+</item>
+
+<item>
+	<id>52</id>
+	<name>Mũi tên hợp kim</name>
+</item>
+
+<item>
+	<id>53</id>
+	<name>Can xăng</name>
+</item>
+
+<item>
+	<id>54</id>
+	<name>Chai nước</name>
+</item>
+
+<item>
+	<id>55</id>
+	<name>Bình tông</name>
+</item>
+
+<item>
+	<id>56</id>
+	<name>Mìn bộ binh</name>
+</item>
+
+<item>
+	<id>57</id>
+	<name>Bẫy gấu</name>
+</item>
+
+<item>
+	<id>58</id>
+	<name>Đạn .22 LR</name>
+</item>
+
+<item>
+	<id>59</id>
+	<name>Bộ dụng cụ sửa xe</name>
+</item>
+
+<item>
+	<id>60</id>
+	<name>Thịt sống</name>
+</item>
+
+<item>
+	<id>61</id>
+	<name>Thịt nướng</name>
+</item>
+
+<item>
+	<id>62</id>
+	<name>Nuka-Cola</name>
+</item>
+
+<item>
+	<id>63</id>
+	<name>Nước tăng lực</name>
+</item>
+
+<item>
+	<id>64</id>
+	<name>Trao đổi tương xứng</name>
+</item>
+
+<item>
+	<id>65</id>
+	<name>Hộp đồ xuyên không</name>
+</item>
+
+<item>
+	<id>66</id>
+	<name>Chế độ xây dựng</name>
+</item>
+
+<item>
+	<id>67</id>
+	<name>Cửa hàng xp</name>
+</item>
+
+<item>
+	<id>68</id>
+	<name>Gói hạt giống bí ngòi</name>
+</item>
+
+<item>
+	<id>69</id>
+	<name>Đạn 9x19 P</name>
+</item>
+
+<item>
+	<id>70</id>
+	<name>Dây thép gai</name>
+</item>
+
+<item>
+	<id>71</id>
+	<name>Thịt thỏ sống</name>
+</item>
+
+<item>
+	<id>72</id>
+	<name>Thịt thỏ nướng</name>
+</item>
+
+<item>
+	<id>73</id>
+	<name>Quả mây bồng</name>
+</item>
+
+<item>
+	<id>74</id>
+	<name>Quả việt quất</name>
+</item>
+
+<item>
+	<id>75</id>
+	<name>Bộ đàm</name>
+</item>
+
+<item>
+	<id>76</id>
+	<name>RDS</name>
+</item>
+
+<item>
+	<id>77</id>
+	<name>KN PU</name>
+</item>
+
+<item>
+	<id>78</id>
+	<name>KN PSO-1</name>
+</item>
+
+<item>
+	<id>79</id>
+	<name>KN ACOG</name>
+</item>
+
+<item>
+	<id>80</id>
+	<name>Giảm thanh 5.45</name>
+</item>
+
+<item>
+	<id>81</id>
+	<name>Giảm thanh 5.56</name>
+</item>
+
+<item>
+	<id>82</id>
+	<name>Cưa sắt</name>
+</item>
+
+<item>
+	<id>83</id>
+	<name>Băng đeo đạn</name>
+</item>
+
+<item>
+	<id>85</id>
+	<name>Khẩu phần MRE</name>
+</item>
+
+<item>
+	<id>86</id>
+	<name>Cần câu xịn</name>
+</item>
+
+<item>
+	<id>87</id>
+	<name>Cần câu đơn sơ</name>
+</item>
+
+<item>
+	<id>88</id>
+	<name>Hộp bảo vệ chống sốc</name>
+</item>
+
+<item>
+	<id>89</id>
+	<name>Magpul</name>
+</item>
+
+<item>
+	<id>90</id>
+	<name>Đầu thu hẹp nòng</name>
+</item>
+
+<item>
+	<id>91</id>
+	<name>Cá trích</name>
+</item>
+
+<item>
+	<id>92</id>
+	<name>Cá hồi</name>
+</item>
+
+<item>
+	<id>93</id>
+	<name>Cá giếc biển</name>
+</item>
+
+<item>
+	<id>94</id>
+	<name>Cá vược</name>
+</item>
+
+<item>
+	<id>95</id>
+	<name>Lườn cá nướng nhỏ</name>
+</item>
+
+<item>
+	<id>96</id>
+	<name>Lườn cá nướng lớn</name>
+</item>
+
+<item>
+	<id>97</id>
+	<name>Nấm Psilocybin🍄</name>
+</item>
+
+<item>
+	<id>98</id>
+	<name>KN 8x</name>
+</item>
+
+<item>
+	<id>99</id>
+	<name>Mìn Claymore</name>
+</item>
+
+<item>
+	<id>100</id>
+	<name>Đạn 9x18 M</name>
+</item>
+
+<item>
+	<id>101</id>
+	<name>Đạn 9x39</name>
+</item>
+
+<item>
+	<id>102</id>
+	<name>Bom xăng Molotov</name>
+</item>
+
+<item>
+	<id>103</id>
+	<name>Súng pháo sáng</name>
+</item>
+
+<item>
+	<id>104</id>
+	<name>Thùng đạn .50 BMG</name>
+</item>
+
+<item>
+	<id>105</id>
+	<name>Đạn lựu 40mm</name>
+</item>
+
+<item>
+	<id>106</id>
+	<name>Đạn lựu VOG-25</name>
+</item>
+
+<item>
+	<id>107</id>
+	<name>M203</name>
+</item>
+
+<item>
+	<id>108</id>
+	<name>GP-25</name>
+</item>
+
+<item>
+	<id>109</id>
+	<name>Bộ truyền dịch</name>
+</item>
+
+<item>
+	<id>110</id>
+	<name>Đá mài</name>
+</item>
+
+<item>
+	<id>111</id>
+	<name>TC AK</name>
+</item>
+
+<item>
+	<id>112</id>
+	<name>TC gắn ray</name>
+</item>
+
+<item>
+	<id>113</id>
+	<name>Ghi chú bản đồ</name>
+</item>
+
+<item>
+	<id>114</id>
+	<name>Quả cơm cháy</name>
+</item>
+
+<item>
+	<id>115</id>
+	<name>Ống nhòm</name>
+</item>
+
+<item>
+	<id>116</id>
+	<name>Sổ tay trinh sát</name>
+</item>
+
+<item>
+	<id>117</id>
+	<name>Bạt</name>
+</item>
+
+<item>
+	<id>118</id>
+	<name>Băng cá nhân</name>
+</item>
+
+<item>
+	<id>119</id>
+	<name>Lựu đạn khói M18</name>
+</item>
+
+<item>
+	<id>120</id>
+	<name>Thuốc lá Liên Xô</name>
+</item>
+
+<item>
+	<id>121</id>
+	<name>Bia</name>
+</item>
+
+<item>
+	<id>122</id>
+	<name>Keo Epoxy</name>
+</item>
+
+<item>
+	<id>123</id>
+	<name>Phân bón</name>
+</item>
+
+<item>
+	<id>124</id>
+	<name>Đèn laze</name>
+</item>
+
+<item>
+	<id>125</id>
+	<name>Bật lửa</name>
+</item>
+
+<item>
+	<id>126</id>
+	<name>Thẻ từ</name>
+</item>
+
+<item>
+	<id>127</id>
+	<name>Giảm thanh tự chế</name>
+</item>
+
+<item>
+	<id>128</id>
+	<name>KN NĐ PVS-4</name>
+</item>
+
+<item>
+	<id>129</id>
+	<name>KN NĐ 1PN51</name>
+</item>
+
+<item>
+	<id>130</id>
+	<name>Băng đạn tròn 5.56 AR</name>
+</item>
+
+<item>
+	<id>131</id>
+	<name>Băng đạn tròn 7.62 AK</name>
+</item>
+
+<item>
+	<id>132</id>
+	<name>Chảo rán</name>
+</item>
+
+<item>
+	<id>133</id>
+	<name>Mặt nạ phòng độc</name>
+</item>
+
+<item>
+	<id>134</id>
+	<name>Mũ trùm đầu Balaclava</name>
+</item>
+
+<item>
+	<id>135</id>
+	<name>Mặt nạ phòng độc GP-5</name>
+</item>
+
+<item>
+	<id>136</id>
+	<name>Mặt nạ chú hề</name>
+</item>
+
+<item>
+	<id>137</id>
+	<name>Găng tay tác chiến</name>
+</item>
+
+<item>
+	<id>138</id>
+	<name>Đạn .308 Win</name>
+</item>
+
+<item>
+	<id>139</id>
+	<name>Giày thể thao</name>
+</item>
+
+<item>
+	<id>140</id>
+	<name>Ủng đi rừng</name>
+</item>
+
+<item>
+	<id>141</id>
+	<name>Ủng quân đội</name>
+</item>
+
+<item>
+	<id>142</id>
+	<name>Dây đeo súng</name>
+</item>
+
+<item>
+	<id>143</id>
+	<name>Viên than hoạt tính</name>
+</item>
+
+<item>
+	<id>144</id>
+	<name>Đèn khò</name>
+</item>
+
+<item>
+	<id>145</id>
+	<name>Bộ đồ ngụy trang</name>
+</item>
+
+<item>
+	<id>146</id>
+	<name>Đèn pin súng trường</name>
+</item>
+
+<item>
+	<id>147</id>
+	<name>TC laze cho AK</name>
+</item>
+
+<item>
+	<id>148</id>
+	<name>TC laze gắn ray</name>
+</item>
+
+<item>
+	<id>700</id>
+	<name>Ủng NBC</name>
+</item>
+
+<item>
+	<id>701</id>
+	<name>Găng NBC</name>
+</item>
+
+<item>
+	<id>702</id>
+	<name>Bộ đồ bảo hộ cấp A</name>
+</item>
+
+<item>
+	<id>703</id>
+	<name>Bộ đồ bảo hộ cấp C</name>
+</item>
+
+<item>
+	<id>704</id>
+	<name>Băng đạn tròn 12G</name>
+</item>
+
+<item>
+	<id>705</id>
+	<name>Thùng sơn</name>
+</item>
+
+<item>
+	<id>706</id>
+	<name>Đèn pin đội đầu</name>
+</item>
+
+<item>
+	<id>707</id>
+	<name>Kính NĐ</name>
+</item>
+
+<item>
+	<id>708</id>
+	<name>Bộ sơ cứu AI-2</name>
+</item>
+
+<item>
+	<id>709</id>
+	<name>Chuồng chó</name>
+</item>
+
+<item>
+	<id>710</id>
+	<name>Morphine</name>
+</item>
+
+<item>
+	<id>711</id>
+	<name>Bộ đồ CBRN</name>
+</item>
+
+<item>
+	<id>712</id>
+	<name>Hải đồ</name>
+</item>
+
+<item>
+	<id>713</id>
+	<name>Bộ đồ bảo hộ cấp B</name>
+</item>
+
+<item>
+	<id>714</id>
+	<name>Da hươu</name>
+</item>
+
+<item>
+	<id>715</id>
+	<name>Băng đạn tròn 5.45 AK</name>
+</item>
+
+<item>
+	<id>716</id>
+	<name>Vòng cổ có gai</name>
+</item>
+
+<item>
+	<id>717</id>
+	<name>Túi thồ hàng</name>
+</item>
+
+<item>
+	<id>718</id>
+	<name>Trứng</name>
+</item>
+
+<item>
+	<id>719</id>
+	<name>Thịt gà sống</name>
+</item>
+
+<item>
+	<id>720</id>
+	<name>Thịt gà chín</name>
+</item>
+
+<item>
+	<id>721</id>
+	<name>RDS súng ngắn</name>
+</item>
+
+<item>
+	<id>722</id>
+	<name>Giảm thanh súng ngắn</name>
+</item>
+
+<item>
+	<id>723</id>
+	<name>Đèn pin súng ngắn</name>
+</item>
+
+<item>
+	<id>724</id>
+	<name>Trứng ốp la</name>
+</item>
+
+<item>
+	<id>725</id>
+	<name>Thịt xào ớt chuông</name>
+</item>
+
+<item>
+	<id>726</id>
+	<name>Trứng Shakshuka</name>
+</item>
+
+<item>
+	<id>727</id>
+	<name>Đèn chiếu rọi</name>
+</item>
+
+<item>
+	<id>728</id>
+	<name>Giun đất</name>
+</item>
+
+<item>
+	<id>729</id>
+	<name>Lựu đạn tự chế</name>
+</item>
+
+<item>
+	<id>730</id>
+	<name>FNX 45</name>
+</item>
+
+<item>
+	<id>731</id>
+	<name>Colt 1911</name>
+</item>
+
+<item>
+	<id>732</id>
+	<name>Magnum .357</name>
+</item>
+
+<item>
+	<id>733</id>
+	<name>Amphibia S</name>
+</item>
+
+<item>
+	<id>734</id>
+	<name>Glock 17</name>
+</item>
+
+<item>
+	<id>735</id>
+	<name>IZh-43 cưa nòng</name>
+</item>
+
+<item>
+	<id>736</id>
+	<name>Obrez Mosin</name>
+</item>
+
+<item>
+	<id>737</id>
+	<name>Colt vip</name>
+</item>
+
+<item>
+	<id>738</id>
+	<name>Mare's Leg</name>
+</item>
+
+<item>
+	<id>739</id>
+	<name>Makarov PM</name>
+</item>
+
+<item>
+	<id>740</id>
+	<name>Makarov PB</name>
+</item>
+
+<item>
+	<id>741</id>
+	<name>Desert Eagle</name>
+</item>
+
+<item>
+	<id>742</id>
+	<name>M79 Thumper</name>
+</item>
+
+<item>
+	<id>743</id>
+	<name>Blaze cưa nòng</name>
+</item>
+
+<item>
+	<id>744</id>
+	<name>Longhorn</name>
+</item>
+
+<item>
+	<id>745</id>
+	<name>MAC-10</name>
+</item>
+
+<item>
+	<id>746</id>
+	<name>Mini-UZI</name>
+</item>
+
+<item>
+	<id>747</id>
+	<name>Thuốc nổ C-4</name>
+</item>
+
+<item>
+	<id>748</id>
+	<name>Mũ giáng sinh</name>
+</item>
+
+<item>
+	<id>749</id>
+	<name>Hộp quà</name>
+</item>
+
+<item>
+	<id>750</id>
+	<name>Thit nguoi</name>
+</item>
+
+<item>
+	<id>751</id>
+	<name>Thit nguoi nấu chín</name>
+</item>
+
+<item>
+	<id>752</id>
+	<name>Túi đeo chéo</name>
+</item>
+
+<item>
+	<id>753</id>
+	<name>Túi đeo chéo quân đội</name>
+</item>
+
+<item>
+	<id>754</id>
+	<name>Túi đeo chéo y tế</name>
+</item>
+
+<item>
+	<id>755</id>
+	<name>Hộp đựng súng</name>
+</item>
+
+<item>
+	<id>756</id>
+	<name>Bao đựng súng ngắn</name>
+</item>
+
+<item>
+	<id>757</id>
+	<name>Găng tay lao động</name>
+</item>
+
+<item>
+	<id>758</id>
+	<name>Đạn 12.7x108</name>
+</item>
+
+<item>
+	<id>759</id>
+	<name>Lõi lọc nước (Tốt)</name>
+</item>
+
+<item>
+	<id>760</id>
+	<name>Lõi lọc nước (Rỗng)</name>
+</item>
+
+<item>
+	<id>761</id>
+	<name>Hộp đạn</name>
+</item>
+
+<item>
+	<id>762</id>
+	<name>Hộp đạn 5.56x45</name>
+</item>
+
+<item>
+	<id>763</id>
+	<name>Hộp đạn .45 ACP</name>
+</item>
+
+<item>
+	<id>764</id>
+	<name>Hộp đạn 7.62x54R</name>
+</item>
+
+<item>
+	<id>765</id>
+	<name>Hộp đạn 7.62x39</name>
+</item>
+
+<item>
+	<id>766</id>
+	<name>Hộp đạn 5.45x39</name>
+</item>
+
+<item>
+	<id>767</id>
+	<name>Hộp đạn .357 M</name>
+</item>
+
+<item>
+	<id>768</id>
+	<name>Hộp đạn 12 Gauge</name>
+</item>
+
+<item>
+	<id>769</id>
+	<name>Hộp đạn .22 LR</name>
+</item>
+
+<item>
+	<id>770</id>
+	<name>Hộp đạn 9x19 P</name>
+</item>
+
+<item>
+	<id>771</id>
+	<name>Hộp đạn 9x18 M</name>
+</item>
+
+<item>
+	<id>772</id>
+	<name>Hộp đạn 9x39</name>
+</item>
+
+<item>
+	<id>773</id>
+	<name>Hộp đạn .308 Win</name>
+</item>
+
+<item>
+	<id>774</id>
+	<name>Hộp đạn 12.7x108</name>
+</item>
+
+<item>
+	<id>775</id>
+	<name>Hộp đạn lựu 40mm</name>
+</item>
+
+<item>
+	<id>776</id>
+	<name>Hộp đạn lựu VOG-25</name>
+</item>
+
+<item>
+	<id>777</id>
+	<name>Quả lê</name>
+</item>
+
+<item>
+	<id>778</id>
+	<name>Bao bố (Đựng gà)</name>
+</item>
+
+<item>
+	<id>779</id>
+	<name>Bao bố (Đựng heo)</name>
+</item>
+
+<item>
+	<id>780</id>
+	<name>Thịt sói sống</name>
+</item>
+
+<item>
+	<id>781</id>
+	<name>Thịt sói nướng</name>
+</item>
+
+<item>
+	<id>782</id>
+	<name>Thịt gấu sống</name>
+</item>
+
+<item>
+	<id>783</id>
+	<name>Thịt gấu nướng</name>
+</item>
+
+<item>
+	<id>784</id>
+	<name>Da gấu</name>
+</item>
+
+<item>
+	<id>785</id>
+	<name>Romero 77</name>
+</item>
+
+<item>
+	<id>786</id>
+	<name>Đèn bí ngô</name>
+</item>
+
+<item>
+	<id>787</id>
+	<name>Mũ phù thủy</name>
+</item>
+
+<item>
+	<id>788</id>
+	<name>Đèn LED Giáng Sinh</name>
+</item>
+
+<item>
+	<id>999</id>
+	<name>
+</name>
+</item>
+
+<!--Vũ khí-->
+
+<item>
+	<id>151</id>
+	<name>FNX 45</name>
+</item>
+
+<item>
+	<id>152</id>
+	<name>Colt 1911</name>
+</item>
+
+<item>
+	<id>153</id>
+	<name>Magnum .357</name>
+</item>
+
+<item>
+	<id>154</id>
+	<name>IZh-43</name>
+</item>
+
+<item>
+	<id>155</id>
+	<name>Remington 870</name>
+</item>
+
+<item>
+	<id>156</id>
+	<name>Mosin-Nagant</name>
+</item>
+
+<item>
+	<id>157</id>
+	<name>SKS</name>
+</item>
+
+<item>
+	<id>158</id>
+	<name>M4A1</name>
+</item>
+
+<item>
+	<id>159</id>
+	<name>AKM</name>
+</item>
+
+<item>
+	<id>160</id>
+	<name>AK-74M</name>
+</item>
+
+<item>
+	<id>161</id>
+	<name>AKs-74u</name>
+</item>
+
+<item>
+	<id>162</id>
+	<name>L85A2</name>
+</item>
+
+<item>
+	<id>163</id>
+	<name>Cung tự chế</name>
+</item>
+
+<item>
+	<id>164</id>
+	<name>Nỏ săn</name>
+</item>
+
+<item>
+	<id>165</id>
+	<name>Amphibia S</name>
+</item>
+
+<item>
+	<id>166</id>
+	<name>Ruger 10/22</name>
+</item>
+
+<item>
+	<id>167</id>
+	<name>M92 Repeater</name>
+</item>
+
+<item>
+	<id>168</id>
+	<name>SVD Dragunov</name>
+</item>
+
+<item>
+	<id>169</id>
+	<name>MP5K</name>
+</item>
+
+<item>
+	<id>170</id>
+	<name>Glock 17</name>
+</item>
+
+<item>
+	<id>171</id>
+	<name>IZh-43 cưa nòng</name>
+</item>
+
+<item>
+	<id>172</id>
+	<name>Obrez Mosin</name>
+</item>
+
+<item>
+	<id>173</id>
+	<name>UMP-45</name>
+</item>
+
+<item>
+	<id>174</id>
+	<name>RPK</name>
+</item>
+
+<item>
+	<id>175</id>
+	<name>FN-FAL</name>
+</item>
+
+<item>
+	<id>176</id>
+	<name>Colt vip</name>
+</item>
+
+<item>
+	<id>177</id>
+	<name>AUG A1</name>
+</item>
+
+<item>
+	<id>178</id>
+	<name>Saiga-12K</name>
+</item>
+
+<item>
+	<id>179</id>
+	<name>MAC-10</name>
+</item>
+
+<item>
+	<id>180</id>
+	<name>Mare's Leg</name>
+</item>
+
+<item>
+	<id>181</id>
+	<name>Makarov PM</name>
+</item>
+
+<item>
+	<id>182</id>
+	<name>Makarov PB</name>
+</item>
+
+<item>
+	<id>183</id>
+	<name>PP-19 Bizon</name>
+</item>
+
+<item>
+	<id>184</id>
+	<name>OTs-14 Groza</name>
+</item>
+
+<item>
+	<id>185</id>
+	<name>VSS Vintorez</name>
+</item>
+
+<item>
+	<id>186</id>
+	<name>SV-98</name>
+</item>
+
+<item>
+	<id>187</id>
+	<name>Madsen</name>
+</item>
+
+<item>
+	<id>188</id>
+	<name>AN-94</name>
+</item>
+
+<item>
+	<id>189</id>
+	<name>Desert Eagle</name>
+</item>
+
+<item>
+	<id>190</id>
+	<name>R11-87 giảm thanh</name>
+</item>
+
+<item>
+	<id>191</id>
+	<name>M16A2</name>
+</item>
+
+<item>
+	<id>192</id>
+	<name>KRISS Vector</name>
+</item>
+
+<item>
+	<id>193</id>
+	<name>M4A1</name>
+</item>
+
+<item>
+	<id>194</id>
+	<name>AKM</name>
+</item>
+
+<item>
+	<id>195</id>
+	<name>M70 Tundra</name>
+</item>
+
+<item>
+	<id>196</id>
+	<name>Saiga-12K</name>
+</item>
+
+<item>
+	<id>197</id>
+	<name>RPK</name>
+</item>
+
+<item>
+	<id>198</id>
+	<name>M16A2</name>
+</item>
+
+<item>
+	<id>199</id>
+	<name>AUG A1</name>
+</item>
+
+<item>
+	<id>230</id>
+	<name>Milkor MGL</name>
+</item>
+
+<item>
+	<id>231</id>
+	<name>Blaze</name>
+</item>
+
+<item>
+	<id>232</id>
+	<name>FAMAS F1</name>
+</item>
+
+<item>
+	<id>233</id>
+	<name>Mini-14</name>
+</item>
+
+<item>
+	<id>234</id>
+	<name>M79 Thumper</name>
+</item>
+
+<item>
+	<id>235</id>
+	<name>Blaze cưa nòng</name>
+</item>
+
+<item>
+	<id>236</id>
+	<name>Longhorn</name>
+</item>
+
+<item>
+	<id>237</id>
+	<name>AK-74M</name>
+</item>
+
+<item>
+	<id>238</id>
+	<name>AKs-74u</name>
+</item>
+
+<item>
+	<id>239</id>
+	<name>Mini-UZI</name>
+</item>
+
+<item>
+	<id>240</id>
+	<name>AS-VAL</name>
+</item>
+
+<item>
+	<id>241</id>
+	<name>M249 SAW</name>
+</item>
+
+<item>
+	<id>242</id>
+	<name>OSV-96</name>
+</item>
+
+<item>
+	<id>243</id>
+	<name>Súng phun lửa M-40</name>
+</item>
+
+<item>
+	<id>244</id>
+	<name>Romero 77</name>
+</item>
+
+<item>
+	<id>245</id>
+	<name>M134 Minigun</name>
+</item>
+
+<item>
+	<id>246</id>
+	<name>PKM</name>
+</item>
+
+<!--Cận chiến-->
+
+<item>
+	<id>200</id>
+	<name>Mỏ lết</name>
+</item>
+
+<item>
+	<id>201</id>
+	<name>Xẻng</name>
+</item>
+
+<item>
+	<id>202</id>
+	<name>Rìu nhỏ</name>
+</item>
+
+<item>
+	<id>203</id>
+	<name>Gậy bóng chày</name>
+</item>
+
+<item>
+	<id>204</id>
+	<name>Rìu cứu hỏa</name>
+</item>
+
+<item>
+	<id>205</id>
+	<name>Xà beng</name>
+</item>
+
+<item>
+	<id>206</id>
+	<name>Cuốc chim</name>
+</item>
+
+<item>
+	<id>207</id>
+	<name>Chĩa</name>
+</item>
+
+<item>
+	<id>208</id>
+	<name>Búa tạ</name>
+</item>
+
+<item>
+	<id>209</id>
+	<name>Kiếm hiệp sĩ</name>
+</item>
+
+<item>
+	<id>210</id>
+	<name>Chảo</name>
+</item>
+
+<item>
+	<id>211</id>
+	<name>Katana</name>
+</item>
+
+<item>
+	<id>212</id>
+	<name>Gậy quấn dây thép</name>
+</item>
+
+<item>
+	<id>213</id>
+	<name>Máy cưa</name>
+</item>
+
+<item>
+	<id>214</id>
+	<name>Máy phát điện</name>
+</item>
+
+<item>
+	<id>215</id>
+	<name>Tấm kim loại</name>
+</item>
+
+<item>
+	<id>216</id>
+	<name>Đuốc</name>
+</item>
+
+<!--Trang phục đầu-->
+
+<item>
+	<id>250</id>
+	<name>Mặt nạ phòng độc</name>
+</item>
+
+<item>
+	<id>251</id>
+	<name>Mũ cối quân đội</name>
+</item>
+
+<item>
+	<id>252</id>
+	<name>Mũ bảo hiểm</name>
+</item>
+
+<item>
+	<id>253</id>
+	<name>Mũ bảo hiểm</name>
+</item>
+
+<item>
+	<id>254</id>
+	<name>Mũ len</name>
+</item>
+
+<item>
+	<id>255</id>
+	<name>Beret</name>
+</item>
+
+<item>
+	<id>256</id>
+	<name>Mũ lưỡi trai</name>
+</item>
+
+<item>
+	<id>257</id>
+	<name>Mũ Balaclava</name>
+</item>
+
+<item>
+	<id>258</id>
+	<name>Mũ lông Ushanka</name>
+</item>
+
+<item>
+	<id>259</id>
+	<name>Mũ bảo hộ</name>
+</item>
+
+<item>
+	<id>260</id>
+	<name>Đèn pin đội đầu</name>
+</item>
+
+<item>
+	<id>261</id>
+	<name>Mũ cao bồi</name>
+</item>
+
+<item>
+	<id>262</id>
+	<name>Mặt nạ hàn</name>
+</item>
+
+<item>
+	<id>263</id>
+	<name>Mũ Gorka</name>
+</item>
+
+<item>
+	<id>264</id>
+	<name>Mũ cảnh sát</name>
+</item>
+
+<item>
+	<id>265</id>
+	<name>Kính NĐ</name>
+</item>
+
+<item>
+	<id>266</id>
+	<name>Khăn Bandana</name>
+</item>
+
+<item>
+	<id>267</id>
+	<name>Mũ sắt Thập Tự Quân</name>
+</item>
+
+<item>
+	<id>268</id>
+	<name>Mũ phi công</name>
+</item>
+
+<item>
+	<id>269</id>
+	<name>Mũ Altyn</name>
+</item>
+
+<item>
+	<id>270</id>
+	<name>Mũ Rys-T</name>
+</item>
+
+<item>
+	<id>271</id>
+	<name>Mặt nạ phòng độc GP-5</name>
+</item>
+
+<item>
+	<id>272</id>
+	<name>Mặt nạ chú hề</name>
+</item>
+
+<item>
+	<id>273</id>
+	<name>Mũ đặc nhiệm</name>
+</item>
+
+<item>
+	<id>274</id>
+	<name>Mũ đặc nhiệm (Đèn)</name>
+</item>
+
+<item>
+	<id>275</id>
+	<name>Mũ đặc nhiệm (NĐ)</name>
+</item>
+
+<item>
+	<id>276</id>
+	<name>Mũ đặc nhiệm (Đèn + NĐ)</name>
+</item>
+
+<item>
+	<id>277</id>
+	<name>Mũ Altyn NĐ</name>
+</item>
+
+<!--Quần-->
+
+<item>
+	<id>300</id>
+	<name>Quần bò</name>
+</item>
+
+<item>
+	<id>301</id>
+	<name>Quần lao động</name>
+</item>
+
+<item>
+	<id>302</id>
+	<name>Quần thể thao</name>
+</item>
+
+<item>
+	<id>303</id>
+	<name>Quần Gorka</name>
+</item>
+
+<item>
+	<id>304</id>
+	<name>Quần Orel</name>
+</item>
+
+<item>
+	<id>305</id>
+	<name>Quần y tế</name>
+</item>
+
+<item>
+	<id>306</id>
+	<name>Quần thợ săn</name>
+</item>
+
+<item>
+	<id>307</id>
+	<name>Quần cứu hỏa</name>
+</item>
+
+
+<!--Trang phục thân trên-->
+
+<item>
+	<id>350</id>
+	<name>Áo phông</name>
+</item>
+
+<item>
+	<id>351</id>
+	<name>Áo sơ mi</name>
+</item>
+
+<item>
+	<id>352</id>
+	<name>Áo sơ mi</name>
+</item>
+
+<item>
+	<id>353</id>
+	<name>Áo mưa</name>
+</item>
+
+<item>
+	<id>354</id>
+	<name>Áo khoác</name>
+</item>
+
+<item>
+	<id>355</id>
+	<name>Áo Gorka</name>
+</item>
+
+<item>
+	<id>356</id>
+	<name>Áo khoác nỉ</name>
+</item>
+
+<item>
+	<id>357</id>
+	<name>Áo khoác nỉ</name>
+</item>
+
+<item>
+	<id>358</id>
+	<name>Áo măng tô</name>
+</item>
+
+<item>
+	<id>359</id>
+	<name>Áo y tế</name>
+</item>
+
+<item>
+	<id>360</id>
+	<name>Áo Orel</name>
+</item>
+
+<item>
+	<id>361</id>
+	<name>Áo thể thao</name>
+</item>
+
+<item>
+	<id>362</id>
+	<name>Váy</name>
+</item>
+
+<item>
+	<id>363</id>
+	<name>Áo phao</name>
+</item>
+
+<item>
+	<id>364</id>
+	<name>Áo thợ săn</name>
+</item>
+
+<item>
+	<id>365</id>
+	<name>Áo len</name>
+</item>
+
+<item>
+	<id>366</id>
+	<name>Áo Hoodie vjp</name>
+</item>
+
+<item>
+	<id>367</id>
+	<name>Áo cứu hỏa</name>
+</item>
+
+<item>
+	<id>368</id>
+	<name>Áo giáp xích</name>
+</item>
+
+<!--Vest-->
+
+<item>
+	<id>400</id>
+	<name>Vest chống đạn</name>
+</item>
+
+<item>
+	<id>401</id>
+	<name>Vest phóng viên</name>
+</item>
+
+<item>
+	<id>402</id>
+	<name>Vest đột kích</name>
+</item>
+
+<item>
+	<id>403</id>
+	<name>Vest nhiều túi</name>
+</item>
+
+<item>
+	<id>404</id>
+	<name>Vest Kevlar</name>
+</item>
+
+<item>
+	<id>405</id>
+	<name>Vest Liên Xô</name>
+</item>
+
+<item>
+	<id>406</id>
+	<name>Tạp dề</name>
+</item>
+
+<item>
+	<id>407</id>
+	<name>Bộ đồ ngụy trang</name>
+</item>
+
+<item>
+	<id>408</id>
+	<name>Vest hạng nặng M</name>
+</item>
+
+<item>
+	<id>409</id>
+	<name>Bộ đồ bảo hộ cấp A</name>
+</item>
+
+<item>
+	<id>410</id>
+	<name>Bộ đồ CBRN Kevlar</name>
+</item>
+
+<item>
+	<id>411</id>
+	<name>Bộ đồ CBRN hạng nặng</name>
+</item>
+
+<item>
+	<id>412</id>
+	<name>Bộ đồ CBRN ngụy trang</name>
+</item>
+
+<item>
+	<id>413</id>
+	<name>Bộ đồ bảo hộ cấp C</name>
+</item>
+
+<item>
+	<id>414</id>
+	<name>Bộ đồ bảo hộ cấp B</name>
+</item>
+
+<item>
+	<id>415</id>
+	<name>Bộ đồ CBRN</name>
+</item>
+
+<!--Balô-->
+
+<item>
+	<id>450</id>
+	<name>Balô Taloon</name>
+</item>
+
+<item>
+	<id>451</id>
+	<name>Balô thợ săn</name>
+</item>
+
+<item>
+	<id>452</id>
+	<name>Balô leo núi</name>
+</item>
+
+<item>
+	<id>453</id>
+	<name>Cặp sách</name>
+</item>
+
+<item>
+	<id>454</id>
+	<name>Túi đeo chéo tự chế</name>
+</item>
+
+<item>
+	<id>455</id>
+	<name>Balô tự chế</name>
+</item>
+
+<item>
+	<id>456</id>
+	<name>Lều dân dụng</name>
+</item>
+
+<item>
+	<id>457</id>
+	<name>Balô Tortilla</name>
+</item>
+
+<item>
+	<id>458</id>
+	<name>Túi đeo chéo</name>
+</item>
+
+<item>
+	<id>459</id>
+	<name>Túi đeo chéo quân đội</name>
+</item>
+
+<item>
+	<id>460</id>
+	<name>Túi đeo chéo y tế</name>
+</item>
+
+<item>
+	<id>461</id>
+	<name>Hộp đồ xuyên không</name>
+</item>
+
+<item>
+	<id>462</id>
+	<name>Bình nhiên liệu</name>
+</item>
+
+<!--2.3.5-->
+
+<item>
+	<id>789</id>
+	<name>Kính NĐ P45</name>
+</item>
+
+<item>
+	<id>790</id>
+	<name>Kính NĐ P45</name>
+</item>
+
+<item>
+	<id>791</id>
+	<name>Mũ đặc nhiệm (NĐ P45)</name>
+</item>
+
+<item>
+	<id>792</id>
+	<name>Mũ đặc nhiệm (NĐ P45 + Đèn)</name>
+</item>
+
+<item>
+	<id>793</id>
+	<name>Ống khí độc</name>
+</item>
+
+<item>
+	<id>794</id>
+	<name>Đạn lựu khí độc</name>
+</item>
+
+<!--2.3.8-->
+<item>
+	<id>84</id>
+	<name>Ổ khóa số</name>
+</item>
+
+<item>
+	<id>149</id>
+	<name>Giảm thanh 7.62 - .308</name>
+</item>
+
+<item>
+	<id>217</id>
+	<name>Thùng phuy xanh lá</name>
+</item>
+
+<item>
+	<id>218</id>
+	<name>Thùng phuy xanh dương</name>
+</item>
+
+<item>
+	<id>795</id>
+	<name>Dcụ phá khóa</name>
+</item>
+
+<item>
+	<id>796</id>
+	<name>Cột cờ</name>
+</item>
+
+<!--2.3.9-->
+
+<!-- round 40: the SCAR-17, the ALICE backpack-->
+<item>
+	<id>247</id>
+	<name>SCAR-17</name>
+</item>
+
+<item>
+	<id>463</id>
+	<name>Balô ALICE</name>
+</item>
+
+<!-- round 44: the weapon attachments 797-815 -->
+<item>
+	<id>797</id>
+	<name>TC laze AK Zenit RK-1</name>
+</item>
+
+<item>
+	<id>798</id>
+	<name>TC laze Zenit RK-1</name>
+</item>
+
+<item>
+	<id>799</id>
+	<name>TC laze AK AFG-2</name>
+</item>
+
+<item>
+	<id>800</id>
+	<name>TC laze AFG-2</name>
+</item>
+
+<item>
+	<id>801</id>
+	<name>TC laze AK Hera Arms CQR</name>
+</item>
+
+<item>
+	<id>802</id>
+	<name>TC laze Hera Arms CQR</name>
+</item>
+
+<item>
+	<id>803</id>
+	<name>TC laze AK Fortis Shift</name>
+</item>
+
+<item>
+	<id>804</id>
+	<name>TC laze Fortis Shift</name>
+</item>
+
+<item>
+	<id>805</id>
+	<name>TC Zenit RK-1</name>
+</item>
+
+<item>
+	<id>806</id>
+	<name>TC AFG-2</name>
+</item>
+
+<item>
+	<id>807</id>
+	<name>TC Hera Arms CQR</name>
+</item>
+
+<item>
+	<id>808</id>
+	<name>TC Fortis Shift</name>
+</item>
+
+<item>
+	<id>809</id>
+	<name>KN HOLO</name>
+</item>
+
+<item>
+	<id>810</id>
+	<name>KN Trijicon MRO 1x25 + KN 3x</name>
+</item>
+
+<item>
+	<id>811</id>
+	<name>KN HoloSun AEM</name>
+</item>
+
+<item>
+	<id>812</id>
+	<name>TC AK Fortis Shift</name>
+</item>
+
+<item>
+	<id>813</id>
+	<name>TC AK AFG-2</name>
+</item>
+
+<item>
+	<id>814</id>
+	<name>TC AK Zenit RK-1</name>
+</item>
+
+<item>
+	<id>815</id>
+	<name>TC AK Hera Arms CQR</name>
+</item>
+
+
+<!-- round 48: the MCX Spear, the T65, the Spear QD Suppressor, the PMAG D-50 -->
+<item>
+	<id>248</id>
+	<name>MCX Spear</name>
+</item>
+
+<item>
+	<id>278</id>
+	<name>Mũ T65</name>
+</item>
+
+<item>
+	<id>816</id>
+	<name>Giảm thanh MCX Spear</name>
+</item>
+
+<item>
+	<id>817</id>
+	<name>PMAG D-50</name>
+</item>
+
+<!-- round 49: the KAC SR-25, the Leupold Mark 5HD scopes, the Harris bipod -->
+<item>
+	<id>249</id>
+	<name>KAC SR-25</name>
+</item>
+
+<item>
+	<id>818</id>
+	<name>KN Leupold Mark 5HD (đen)</name>
+</item>
+
+<item>
+	<id>819</id>
+	<name>KN Leupold Mark 5HD (cát)</name>
+</item>
+
+<item>
+	<id>820</id>
+	<name>Chân chống súng Harris</name>
+</item>
+
+<!--Tarkov mode-->
+
+<item>
+	<id>1001</id>
+	<name>Vít rỉ</name>
+</item>
+
+<item>
+	<id>1002</id>
+	<name>Ốc vặn</name>
+</item>
+
+<item>
+	<id>1003</id>
+	<name>Long đen</name>
+</item>
+
+<item>
+	<id>1004</id>
+	<name>Đinh</name>
+</item>
+
+<item>
+	<id>1005</id>
+	<name>Đinh vít</name>
+</item>
+
+<item>
+	<id>1006</id>
+	<name>Ổ bi</name>
+</item>
+
+<item>
+	<id>1007</id>
+	<name>Nò xo</name>
+</item>
+
+<item>
+	<id>1008</id>
+	<name>Sắt vụn</name>
+</item>
+
+<item>
+	<id>1009</id>
+	<name>Dây đồng</name>
+</item>
+
+<item>
+	<id>1010</id>
+	<name>Dây điện</name>
+</item>
+
+<item>
+	<id>1011</id>
+	<name>Băng keo điện</name>
+</item>
+
+<item>
+	<id>1012</id>
+	<name>Băng dính</name>
+</item>
+
+<item>
+	<id>1013</id>
+	<name>Dây rút</name>
+</item>
+
+<item>
+	<id>1014</id>
+	<name>Cầu chì</name>
+</item>
+
+<item>
+	<id>1015</id>
+	<name>Bóng đèn</name>
+</item>
+
+<item>
+	<id>1016</id>
+	<name>Bu-gi</name>
+</item>
+
+<item>
+	<id>1017</id>
+	<name>Pin 2A</name>
+</item>
+
+<item>
+	<id>1018</id>
+	<name>Pin đại</name>
+</item>
+
+<item>
+	<id>1019</id>
+	<name>Gốm cách điện</name>
+</item>
+
+<item>
+	<id>1020</id>
+	<name>Pin sạc lại</name>
+</item>
+
+<item>
+	<id>1021</id>
+	<name>Bo mạch chủ</name>
+</item>
+
+<item>
+	<id>1022</id>
+	<name>Thanh RAM</name>
+</item>
+
+<item>
+	<id>1023</id>
+	<name>CPU</name>
+</item>
+
+<item>
+	<id>1024</id>
+	<name>Điện thoại hỏng</name>
+</item>
+
+<item>
+	<id>1025</id>
+	<name>Nền led hỏng</name>
+</item>
+
+<item>
+	<id>1026</id>
+	<name>Quạt case</name>
+</item>
+
+<item>
+	<id>1027</id>
+	<name>Ổ HDD</name>
+</item>
+
+<item>
+	<id>1028</id>
+	<name>Nguồn</name>
+</item>
+
+<item>
+	<id>1029</id>
+	<name>Mô-tơ</name>
+</item>
+
+<item>
+	<id>1030</id>
+	<name>Relay</name>
+</item>
+
+<item>
+	<id>1031</id>
+	<name>Tụ điện</name>
+</item>
+
+<item>
+	<id>1032</id>
+	<name>Biến áp</name>
+</item>
+
+<item>
+	<id>1033</id>
+	<name>Cờ lê</name>
+</item>
+
+<item>
+	<id>1034</id>
+	<name>Kìm</name>
+</item>
+
+<item>
+	<id>1035</id>
+	<name>Tua vít</name>
+</item>
+
+<item>
+	<id>1036</id>
+	<name>Búa</name>
+</item>
+
+<item>
+	<id>1037</id>
+	<name>Cưa</name>
+</item>
+
+<item>
+	<id>1038</id>
+	<name>Thước cuộn</name>
+</item>
+
+<item>
+	<id>1039</id>
+	<name>Dũa</name>
+</item>
+
+<item>
+	<id>1040</id>
+	<name>Khoan tay</name>
+</item>
+
+<item>
+	<id>1041</id>
+	<name>Lon thiếc rỗng</name>
+</item>
+
+<item>
+	<id>1042</id>
+	<name>Lon thiếc rỗng</name>
+</item>
+
+<item>
+	<id>1043</id>
+	<name>Chai rỗng</name>
+</item>
+
+<item>
+	<id>1044</id>
+	<name>Mảnh kính</name>
+</item>
+
+<item>
+	<id>1045</id>
+	<name>Gói hút ẩm</name>
+</item>
+
+<item>
+	<id>1046</id>
+	<name>Ống cao su</name>
+</item>
+
+<item>
+	<id>1047</id>
+	<name>Mảnh cao su</name>
+</item>
+
+<item>
+	<id>1048</id>
+	<name>Mảnh lốp mòn</name>
+</item>
+
+<item>
+	<id>1049</id>
+	<name>Van áp suất</name>
+</item>
+
+<item>
+	<id>1050</id>
+	<name>Van khóa</name>
+</item>
+
+<item>
+	<id>1051</id>
+	<name>Cút 90 độ</name>
+</item>
+
+<item>
+	<id>1052</id>
+	<name>Ống rỉ</name>
+</item>
+
+<item>
+	<id>1053</id>
+	<name>Xích xe vần</name>
+</item>
+
+<item>
+	<id>1054</id>
+	<name>Bánh răng</name>
+</item>
+
+<item>
+	<id>1055</id>
+	<name>Ổ khóa</name>
+</item>
+
+<item>
+	<id>1056</id>
+	<name>Chùm chìa</name>
+</item>
+
+<item>
+	<id>1057</id>
+	<name>Cuộn chỉ</name>
+</item>
+
+<item>
+	<id>1058</id>
+	<name>Mảnh vải</name>
+</item>
+
+<item>
+	<id>1059</id>
+	<name>Mảnh da</name>
+</item>
+
+<item>
+	<id>1060</id>
+	<name>Dây</name>
+</item>
+
+<item>
+	<id>1061</id>
+	<name>Xà phòng</name>
+</item>
+
+<item>
+	<id>1062</id>
+	<name>Kem đánh răng</name>
+</item>
+
+<item>
+	<id>1063</id>
+	<name>Can dầu rỗng</name>
+</item>
+
+<item>
+	<id>1064</id>
+	<name>Bộ lọc không khí</name>
+</item>
+
+<item>
+	<id>1065</id>
+	<name>Đồng hồ vàng</name>
+</item>
+
+<item>
+	<id>1066</id>
+	<name>Đồng hồ bạc</name>
+</item>
+
+<item>
+	<id>1067</id>
+	<name>Vòng vàng</name>
+</item>
+
+<item>
+	<id>1068</id>
+	<name>Nhẫn ruby</name>
+</item>
+
+<item>
+	<id>1069</id>
+	<name>Vòng ngọc</name>
+</item>
+
+<item>
+	<id>1070</id>
+	<name>Ghim vàng</name>
+</item>
+
+<item>
+	<id>1071</id>
+	<name>Vòng bạc</name>
+</item>
+
+<item>
+	<id>1072</id>
+	<name>Thỏi vàng</name>
+</item>
+
+<item>
+	<id>1073</id>
+	<name>Thỏi bạc</name>
+</item>
+
+<item>
+	<id>1074</id>
+	<name>Tiền xu cổ</name>
+</item>
+
+<item>
+	<id>1075</id>
+	<name>Cuộn xiền</name>
+</item>
+
+<item>
+	<id>1076</id>
+	<name>Ví</name>
+</item>
+
+<item>
+	<id>1077</id>
+	<name>Hộ chiếu</name>
+</item>
+
+<item>
+	<id>1078</id>
+	<name>Tài liệu mật</name>
+</item>
+
+<item>
+	<id>1079</id>
+	<name>Thẻ đỏ</name>
+</item>
+
+<item>
+	<id>1080</id>
+	<name>Thẻ xanh</name>
+</item>
+
+<item>
+	<id>1081</id>
+	<name>USB</name>
+</item>
+
+<item>
+	<id>1082</id>
+	<name>Thẻ SD</name>
+</item>
+
+<item>
+	<id>1083</id>
+	<name>Ổ SSD</name>
+</item>
+
+<item>
+	<id>1084</id>
+	<name>Card đồ họa</name>
+</item>
+
+<item>
+	<id>1085</id>
+	<name>Bộ đàm</name>
+</item>
+
+<item>
+	<id>1086</id>
+	<name>Máy ảnh</name>
+</item>
+
+<item>
+	<id>1087</id>
+	<name>Lens camera</name>
+</item>
+
+<item>
+	<id>1088</id>
+	<name>Máy chơi game</name>
+</item>
+
+<item>
+	<id>1089</id>
+	<name>Máy đo bức xạ</name>
+</item>
+
+<item>
+	<id>1090</id>
+	<name>Đồng hồ vạn năng</name>
+</item>
+
+<item>
+	<id>1091</id>
+	<name>La bàn</name>
+</item>
+
+<item>
+	<id>1092</id>
+	<name>Ống nhòm hỏng</name>
+</item>
+
+<item>
+	<id>1093</id>
+	<name>Kính viễn vọng</name>
+</item>
+
+<item>
+	<id>1094</id>
+	<name>Đồng hồ</name>
+</item>
+
+<item>
+	<id>1095</id>
+	<name>Chìa xe từ</name>
+</item>
+
+<item>
+	<id>1096</id>
+	<name>Máy GPS</name>
+</item>
+
+<item>
+	<id>1097</id>
+	<name>Tượng mel vàng</name>
+</item>
+
+<item>
+	<id>1098</id>
+	<name>Tượng ngựa đồng</name>
+</item>
+
+<item>
+	<id>1099</id>
+	<name>Tượng gấu gỗ</name>
+</item>
+
+<item>
+	<id>1100</id>
+	<name>Chén sứ</name>
+</item>
+
+<item>
+	<id>1101</id>
+	<name>Thìa bạc</name>
+</item>
+
+<item>
+	<id>1102</id>
+	<name>Chân nến đồng</name>
+</item>
+
+<item>
+	<id>1103</id>
+	<name>Vòng thủy phí</name>
+</item>
+
+<item>
+	<id>1104</id>
+	<name>Đá tím</name>
+</item>
+
+<item>
+	<id>1105</id>
+	<name>Gói cafe</name>
+</item>
+
+<item>
+	<id>1106</id>
+	<name>Hộp trà</name>
+</item>
+
+<item>
+	<id>1107</id>
+	<name>Thanh sicula</name>
+</item>
+
+<item>
+	<id>1108</id>
+	<name>Gói đường</name>
+</item>
+
+<item>
+	<id>1109</id>
+	<name>Kẹo cao su</name>
+</item>
+
+<item>
+	<id>1110</id>
+	<name>Bao thuốc</name>
+</item>
+
+<item>
+	<id>1111</id>
+	<name>Hộp xì gà</name>
+</item>
+
+<item>
+	<id>1112</id>
+	<name>Bao diêm</name>
+</item>
+
+<item>
+	<id>1113</id>
+	<name>Phụ gia nhiên liệu</name>
+</item>
+
+<item>
+	<id>1114</id>
+	<name>Dầu lau súng</name>
+</item>
+
+<item>
+	<id>1115</id>
+	<name>Bộ kim chỉ</name>
+</item>
+
+<item>
+	<id>1116</id>
+	<name>Lá đồng</name>
+</item>
+
+<item>
+	<id>1117</id>
+	<name>Keo silicon</name>
+</item>
+
+<item>
+	<id>1118</id>
+	<name>Keo 502</name>
+</item>
+
+<item>
+	<id>1119</id>
+	<name>Sáp đánh bóng</name>
+</item>
+
+<item>
+	<id>1120</id>
+	<name>Đinh tán</name>
+</item>
+
+<item>
+	<id>1121</id>
+	<name>Túi đựng tài liệu</name>
+</item>
+
+<item>
+	<id>1122</id>
+	<name>Bản vẽ</name>
+</item>
+
+<item>
+	<id>1123</id>
+	<name>Cuộn phim</name>
+</item>
+
+<item>
+	<id>1124</id>
+	<name>Băng cát-xét</name>
+</item>
+
+<item>
+	<id>1125</id>
+	<name>Băng VHS</name>
+</item>
+
+<item>
+	<id>1126</id>
+	<name>Đĩa mềm</name>
+</item>
+
+<item>
+	<id>1127</id>
+	<name>Thẻ bài quân nhân</name>
+</item>
+
+<item>
+	<id>1128</id>
+	<name>Sổ sưu tầm tem</name>
+</item>
+
+<item>
+	<id>1129</id>
+	<name>Ống lấy mẫu</name>
+</item>
+
+<item>
+	<id>1130</id>
+	<name>Lọ đựng mẫu</name>
+</item>
+
+<item>
+	<id>1131</id>
+	<name>Đĩa Petri</name>
+</item>
+
+<item>
+	<id>1132</id>
+	<name>Giá đỡ ống nghiệm</name>
+</item>
+
+<item>
+	<id>1133</id>
+	<name>Hộp kính hiển vi</name>
+</item>
+
+<item>
+	<id>1134</id>
+	<name>Ống nhỏ giọt</name>
+</item>
+
+<item>
+	<id>1135</id>
+	<name>Cốc đong chia độ</name>
+</item>
+
+<item>
+	<id>1136</id>
+	<name>Bình tam giác</name>
+</item>
+
+<item>
+	<id>1137</id>
+	<name>Lọ màu hổ phách</name>
+</item>
+
+<item>
+	<id>1138</id>
+	<name>Quỳ tím</name>
+</item>
+
+<item>
+	<id>1139</id>
+	<name>Hộp giấy sắc ký</name>
+</item>
+
+<item>
+	<id>1140</id>
+	<name>Đũa khuấy</name>
+</item>
+
+<item>
+	<id>1141</id>
+	<name>Chén nung</name>
+</item>
+
+<item>
+	<id>1142</id>
+	<name>Cối và chày</name>
+</item>
+
+<item>
+	<id>1143</id>
+	<name>Phễu</name>
+</item>
+
+<item>
+	<id>1144</id>
+	<name>Muỗng xúc bột</name>
+</item>
+
+<item>
+	<id>1145</id>
+	<name>Kéo phẫu thuật</name>
+</item>
+
+<item>
+	<id>1146</id>
+	<name>Kẹp cầm máu</name>
+</item>
+
+<item>
+	<id>1147</id>
+	<name>Nhíp chính xác</name>
+</item>
+
+<item>
+	<id>1148</id>
+	<name>Dao mổ</name>
+</item>
+
+<item>
+	<id>1149</id>
+	<name>Gương nha khoa</name>
+</item>
+
+<item>
+	<id>1150</id>
+	<name>Thám trâm nha khoa</name>
+</item>
+
+<item>
+	<id>1151</id>
+	<name>Ống nghe</name>
+</item>
+
+<item>
+	<id>1152</id>
+	<name>Đèn soi tai</name>
+</item>
+
+<item>
+	<id>1153</id>
+	<name>Máy đo nồng độ oxy</name>
+</item>
+
+<item>
+	<id>1154</id>
+	<name>Nhiệt kế điện tử</name>
+</item>
+
+<item>
+	<id>1155</id>
+	<name>Máy đo huyết áp</name>
+</item>
+
+<item>
+	<id>1156</id>
+	<name>Đèn soi mắt</name>
+</item>
+
+<item>
+	<id>1157</id>
+	<name>Búa phản xạ</name>
+</item>
+
+<item>
+	<id>1158</id>
+	<name>Gói que đè lưỡi</name>
+</item>
+
+<item>
+	<id>1159</id>
+	<name>Mão răng giả</name>
+</item>
+
+<item>
+	<id>1160</id>
+	<name>Hộp răng giả</name>
+</item>
+
+<item>
+	<id>1161</id>
+	<name>Túi nước muối</name>
+</item>
+
+<item>
+	<id>1162</id>
+	<name>Túi máu</name>
+</item>
+
+<item>
+	<id>1163</id>
+	<name>Dây truyền dịch</name>
+</item>
+
+<item>
+	<id>1164</id>
+	<name>Ống tiêm</name>
+</item>
+
+<item>
+	<id>1165</id>
+	<name>Gói kim tiêm</name>
+</item>
+
+<item>
+	<id>1166</id>
+	<name>Bộ chỉ khâu phẫu thuật</name>
+</item>
+
+<item>
+	<id>1167</id>
+	<name>Dây ga-rô</name>
+</item>
+
+<item>
+	<id>1168</id>
+	<name>Nẹp y tế</name>
+</item>
+
+<item>
+	<id>1169</id>
+	<name>Túi chườm lạnh</name>
+</item>
+
+<item>
+	<id>1170</id>
+	<name>Miếng dán giữ nhiệt</name>
+</item>
+
+<item>
+	<id>1171</id>
+	<name>Gói gel trị bỏng</name>
+</item>
+
+<item>
+	<id>1172</id>
+	<name>Gói gạc tẩm cồn</name>
+</item>
+
+<item>
+	<id>1173</id>
+	<name>Ống hít hen suyễn</name>
+</item>
+
+<item>
+	<id>1174</id>
+	<name>Thuốc xịt mũi</name>
+</item>
+
+<item>
+	<id>1175</id>
+	<name>Thuốc nhỏ mắt</name>
+</item>
+
+<item>
+	<id>1176</id>
+	<name>Hũ xi nha khoa</name>
+</item>
+
+<item>
+	<id>1177</id>
+	<name>Kính bảo hộ</name>
+</item>
+
+<item>
+	<id>1178</id>
+	<name>Gói găng tay phẫu thuật</name>
+</item>
+
+<item>
+	<id>1179</id>
+	<name>Mũ trùm đầu y tế</name>
+</item>
+
+<item>
+	<id>1180</id>
+	<name>Bọc giày bảo hộ</name>
+</item>
+
+<item>
+	<id>1181</id>
+	<name>Khăn trải phẫu thuật</name>
+</item>
+
+<item>
+	<id>1182</id>
+	<name>Tạp dề phòng thí nghiệm</name>
+</item>
+
+<item>
+	<id>1183</id>
+	<name>Hộp đựng mẫu sinh học</name>
+</item>
+
+<item>
+	<id>1184</id>
+	<name>Phim liều kế bức xạ</name>
+</item>
+
+<item>
+	<id>1185</id>
+	<name>Thấu kính hiển vi</name>
+</item>
+
+<item>
+	<id>1186</id>
+	<name>Rô-to máy ly tâm</name>
+</item>
+
+<item>
+	<id>1187</id>
+	<name>Thị kính hiển vi</name>
+</item>
+
+<item>
+	<id>1188</id>
+	<name>Nút bình chân không</name>
+</item>
+
+<item>
+	<id>1189</id>
+	<name>Nút cao su</name>
+</item>
+
+<item>
+	<id>1190</id>
+	<name>Cọ rửa ống nghiệm</name>
+</item>
+
+<item>
+	<id>1191</id>
+	<name>Nắp chai thuốc thử</name>
+</item>
+
+<item>
+	<id>1192</id>
+	<name>Phong bì mẫu vật</name>
+</item>
+
+<item>
+	<id>1193</id>
+	<name>Cần siết lực</name>
+</item>
+
+<item>
+	<id>1194</id>
+	<name>Hộp bộ đầu khẩu</name>
+</item>
+
+<item>
+	<id>1195</id>
+	<name>Bộ lục lăng</name>
+</item>
+
+<item>
+	<id>1196</id>
+	<name>Kìm cộng lực</name>
+</item>
+
+<item>
+	<id>1197</id>
+	<name>Xà beng</name>
+</item>
+
+<item>
+	<id>1198</id>
+	<name>Cờ lê</name>
+</item>
+
+<item>
+	<id>1199</id>
+	<name>Kìm tuốt dây</name>
+</item>
+
+<item>
+	<id>1200</id>
+	<name>Kéo cắt tôn</name>
+</item>
+
+<item>
+	<id>1201</id>
+	<name>Đục</name>
+</item>
+
+<item>
+	<id>1202</id>
+	<name>Đột lấy dấu</name>
+</item>
+
+<item>
+	<id>1203</id>
+	<name>Ê tô kẹp bàn</name>
+</item>
+
+<item>
+	<id>1204</id>
+	<name>Kìm chữ G</name>
+</item>
+
+<item>
+	<id>1205</id>
+	<name>Thước thủy</name>
+</item>
+
+<item>
+	<id>1206</id>
+	<name>Thước kẹp</name>
+</item>
+
+<item>
+	<id>1207</id>
+	<name>Mỏ hàn</name>
+</item>
+
+<item>
+	<id>1208</id>
+	<name>Thiếc hàn</name>
+</item>
+
+<item>
+	<id>1209</id>
+	<name>Bộ mũi khoan</name>
+</item>
+
+<item>
+	<id>1210</id>
+	<name>Đĩa mài</name>
+</item>
+
+<item>
+	<id>1211</id>
+	<name>Đĩa cắt</name>
+</item>
+
+<item>
+	<id>1212</id>
+	<name>Giấy nhám</name>
+</item>
+
+<item>
+	<id>1213</id>
+	<name>Bàn chải sắt</name>
+</item>
+
+<item>
+	<id>1214</id>
+	<name>Bó que hàn</name>
+</item>
+
+<item>
+	<id>1215</id>
+	<name>Bình khí propan</name>
+</item>
+
+<item>
+	<id>1216</id>
+	<name>Đầu đèn khò</name>
+</item>
+
+<item>
+	<id>1217</id>
+	<name>Kích thủy lực</name>
+</item>
+
+<item>
+	<id>1218</id>
+	<name>Ròng rọc</name>
+</item>
+
+<item>
+	<id>1219</id>
+	<name>Tăng đơ dây cáp</name>
+</item>
+
+<item>
+	<id>1220</id>
+	<name>Móc khóa leo núi</name>
+</item>
+
+<item>
+	<id>1221</id>
+	<name>Cuộn cáp thép</name>
+</item>
+
+<item>
+	<id>1222</id>
+	<name>Móc xích</name>
+</item>
+
+<item>
+	<id>1223</id>
+	<name>Ma ní nâng hạ</name>
+</item>
+
+<item>
+	<id>1224</id>
+	<name>Dây cáp cẩu hàng</name>
+</item>
+
+<item>
+	<id>1225</id>
+	<name>Cút chữ T</name>
+</item>
+
+<item>
+	<id>1226</id>
+	<name>Mặt bích nối ống</name>
+</item>
+
+<item>
+	<id>1227</id>
+	<name>Vòi nước</name>
+</item>
+
+<item>
+	<id>1228</id>
+	<name>Khớp nối đồng</name>
+</item>
+
+<item>
+	<id>1229</id>
+	<name>Nắp két nước</name>
+</item>
+
+<item>
+	<id>1230</id>
+	<name>Vỏ van hằng nhiệt</name>
+</item>
+
+<item>
+	<id>1231</id>
+	<name>Pít-tông động cơ</name>
+</item>
+
+<item>
+	<id>1232</id>
+	<name>Thanh truyền</name>
+</item>
+
+<item>
+	<id>1233</id>
+	<name>Trục cam</name>
+</item>
+
+<item>
+	<id>1234</id>
+	<name>Trục khuỷu</name>
+</item>
+
+<item>
+	<id>1235</id>
+	<name>Máy phát điện</name>
+</item>
+
+<item>
+	<id>1236</id>
+	<name>Củ đề</name>
+</item>
+
+<item>
+	<id>1237</id>
+	<name>Đĩa ly hợp</name>
+</item>
+
+<item>
+	<id>1238</id>
+	<name>Má phanh</name>
+</item>
+
+<item>
+	<id>1239</id>
+	<name>Đĩa phanh</name>
+</item>
+
+<item>
+	<id>1240</id>
+	<name>Lọc nhiên liệu</name>
+</item>
+
+<item>
+	<id>1241</id>
+	<name>Gạch men</name>
+</item>
+
+<item>
+	<id>1242</id>
+	<name>Gạch đất nung</name>
+</item>
+
+<item>
+	<id>1243</id>
+	<name>Bao xi măng</name>
+</item>
+
+<item>
+	<id>1244</id>
+	<name>Bao thạch cao</name>
+</item>
+
+<item>
+	<id>1245</id>
+	<name>Ngói lợp mái</name>
+</item>
+
+<item>
+	<id>1246</id>
+	<name>Xốp cách nhiệt</name>
+</item>
+
+<item>
+	<id>1247</id>
+	<name>Tấm ván ép</name>
+</item>
+
+<item>
+	<id>1248</id>
+	<name>Cuộn sợi thủy tinh</name>
+</item>
+
+<item>
+	<id>1249</id>
+	<name>Hũ thuốc súng</name>
+</item>
+
+<item>
+	<id>1250</id>
+	<name>Túi lưu huỳnh</name>
+</item>
+
+<item>
+	<id>1251</id>
+	<name>Cục than đá</name>
+</item>
+
+<item>
+	<id>1252</id>
+	<name>Cục than củi</name>
+</item>
+
+<item>
+	<id>1253</id>
+	<name>Chì phế liệu</name>
+</item>
+
+<item>
+	<id>1254</id>
+	<name>Kẽm phế liệu</name>
+</item>
+
+<item>
+	<id>1255</id>
+	<name>Bó thép cây</name>
+</item>
+
+<item>
+	<id>1256</id>
+	<name>Thanh nhôm định hình</name>
+</item>
+
+<item>
+	<id>1257</id>
+	<name>Ảnh cưới</name>
+</item>
+
+<item>
+	<id>1258</id>
+	<name>Khung ảnh</name>
+</item>
+
+<item>
+	<id>1259</id>
+	<name>Huân chương quân đội</name>
+</item>
+
+<item>
+	<id>1260</id>
+	<name>Ruy băng giải thưởng</name>
+</item>
+
+<item>
+	<id>1261</id>
+	<name>Pin cài tráng men</name>
+</item>
+
+<item>
+	<id>1262</id>
+	<name>Huy hiệu cảnh sát trưởng</name>
+</item>
+
+<item>
+	<id>1263</id>
+	<name>Mặt nạ khúc côn cầu</name>
+</item>
+
+<item>
+	<id>1264</id>
+	<name>Bình xứ</name>
+</item>
+
+<item>
+	<id>1265</id>
+	<name>Kèn Harmonica</name>
+</item>
+
+<item>
+	<id>1266</id>
+	<name>Hộp nhạc</name>
+</item>
+
+<item>
+	<id>1267</id>
+	<name>Quân cờ vua</name>
+</item>
+
+<item>
+	<id>1268</id>
+	<name>Quân cờ Domino</name>
+</item>
+
+<item>
+	<id>1269</id>
+	<name>Bài tây</name>
+</item>
+
+<item>
+	<id>1270</id>
+	<name>Xúc xắc</name>
+</item>
+
+<item>
+	<id>1271</id>
+	<name>Khối rubik</name>
+</item>
+
+<item>
+	<id>1272</id>
+	<name>Yo-Yo</name>
+</item>
+
+<item>
+	<id>1273</id>
+	<name>Bàn chải đánh răng</name>
+</item>
+
+<item>
+	<id>1274</id>
+	<name>Lược</name>
+</item>
+
+<item>
+	<id>1275</id>
+	<name>Dao cạo râu</name>
+</item>
+
+<item>
+	<id>1276</id>
+	<name>Cọ cạo râu</name>
+</item>
+
+<item>
+	<id>1277</id>
+	<name>Hộp lưỡi lam</name>
+</item>
+
+<item>
+	<id>1278</id>
+	<name>Bấm móng tay</name>
+</item>
+
+<item>
+	<id>1279</id>
+	<name>Gương cầm tay</name>
+</item>
+
+<item>
+	<id>1280</id>
+	<name>Kẹp tóc</name>
+</item>
+
+<item>
+	<id>1281</id>
+	<name>Khăn lau bát</name>
+</item>
+
+<item>
+	<id>1282</id>
+	<name>Mút rửa bát</name>
+</item>
+
+<item>
+	<id>1283</id>
+	<name>Bùi nhùi</name>
+</item>
+
+<item>
+	<id>1284</id>
+	<name>Bột tẩy rửa</name>
+</item>
+
+<item>
+	<id>1285</id>
+	<name>Chất tẩy rửa</name>
+</item>
+
+<item>
+	<id>1286</id>
+	<name>Bột giặt</name>
+</item>
+
+<item>
+	<id>1287</id>
+	<name>Khối sáp ong</name>
+</item>
+
+<item>
+	<id>1288</id>
+	<name>Xi đánh giày</name>
+</item>
+
+<item>
+	<id>1289</id>
+	<name>Lọ rỗng</name>
+</item>
+
+<item>
+	<id>1290</id>
+	<name>Dụng cụ mở đồ hộp</name>
+</item>
+
+<item>
+	<id>1291</id>
+	<name>Dụng cụ mở nút bần</name>
+</item>
+
+<item>
+	<id>1292</id>
+	<name>Rây lọc trà</name>
+</item>
+
+<item>
+	<id>1293</id>
+	<name>Nĩa</name>
+</item>
+
+<item>
+	<id>1294</id>
+	<name>Muôi</name>
+</item>
+
+<item>
+	<id>1295</id>
+	<name>Nồi nhỏ</name>
+</item>
+
+<item>
+	<id>1296</id>
+	<name>Hộp nấu ăn quân đội</name>
+</item>
+
+<item>
+	<id>1297</id>
+	<name>Dây câu cá</name>
+</item>
+
+<item>
+	<id>1298</id>
+	<name>Móc câu cá</name>
+</item>
+
+<item>
+	<id>1299</id>
+	<name>Chì câu cá</name>
+</item>
+
+<item>
+	<id>1300</id>
+	<name>Phao câu cá</name>
+</item>
+
+<item>
+	<id>1301</id>
+	<name>Mồi giả kim loại</name>
+</item>
+
+<item>
+	<id>1302</id>
+	<name>Phao xốp câu cá</name>
+</item>
+
+<item>
+	<id>1303</id>
+	<name>Lưới đánh cá</name>
+</item>
+
+<item>
+	<id>1304</id>
+	<name>Lồng bẫy cua</name>
+</item>
+
+<item>
+	<id>1305</id>
+	<name>Bó cọc lều</name>
+</item>
+
+<item>
+	<id>1306</id>
+	<name>Tấm bạt</name>
+</item>
+
+<item>
+	<id>1307</id>
+	<name>Thảm ngủ</name>
+</item>
+
+<item>
+	<id>1308</id>
+	<name>Chăn giữ nhiệt</name>
+</item>
+
+<item>
+	<id>1309</id>
+	<name>Màn chống muỗi</name>
+</item>
+
+<item>
+	<id>1310</id>
+	<name>Còi sinh tồn</name>
+</item>
+
+<item>
+	<id>1311</id>
+	<name>Gương báo hiệu</name>
+</item>
+
+<item>
+	<id>1312</id>
+	<name>Gói sưởi cầm tay</name>
+</item>
+
+<item>
+	<id>1313</id>
+	<name>Hộp bản đồ rỗng</name>
+</item>
+
+<item>
+	<id>1314</id>
+	<name>Sổ tay chống nước</name>
+</item>
+
+<item>
+	<id>1315</id>
+	<name>Bó bút chì</name>
+</item>
+
+<item>
+	<id>1316</id>
+	<name>Bút máy</name>
+</item>
+
+<item>
+	<id>1317</id>
+	<name>Lọ mực</name>
+</item>
+
+<item>
+	<id>1318</id>
+	<name>Kính lúp</name>
+</item>
+
+<item>
+	<id>1319</id>
+	<name>Sách bìa cứng cũ</name>
+</item>
+
+<item>
+	<id>1320</id>
+	<name>Hộp đựng ống nhòm</name>
+</item>
+
+<item>
+	<id>1321</id>
+	<name>Tấm pin mặt trời</name>
+</item>
+
+<item>
+	<id>1322</id>
+	<name>Tấm pin mặt trời gấp gọn</name>
+</item>
+
+<item>
+	<id>1323</id>
+	<name>Tấm pin mặt trời bị nứt</name>
+</item>
+
+<item>
+	<id>1324</id>
+	<name>Tấm quang điện rời</name>
+</item>
+
+<item>
+	<id>1325</id>
+	<name>Thanh ray lắp pin</name>
+</item>
+
+<item>
+	<id>1326</id>
+	<name>Giá đỡ nghiêng</name>
+</item>
+
+<item>
+	<id>1327</id>
+	<name>Hộp đấu pin</name>
+</item>
+
+<item>
+	<id>1328</id>
+	<name>Cặp nối MC4</name>
+</item>
+
+<item>
+	<id>1329</id>
+	<name>Mạch sạc PWM</name>
+</item>
+
+<item>
+	<id>1330</id>
+	<name>Mạch sạc MPPT</name>
+</item>
+
+<item>
+	<id>1331</id>
+	<name>Bộ biến tần</name>
+</item>
+
+<item>
+	<id>1332</id>
+	<name>Bộ chuyển đổi DC</name>
+</item>
+
+<item>
+	<id>1333</id>
+	<name>Áptômát một chiều</name>
+</item>
+
+<item>
+	<id>1334</id>
+	<name>Giá đỡ cầu chì nối dây</name>
+</item>
+
+<item>
+	<id>1335</id>
+	<name>Hộp chia điện</name>
+</item>
+
+<item>
+	<id>1336</id>
+	<name>Cọc tiếp địa</name>
+</item>
+
+<item>
+	<id>1337</id>
+	<name>Ắc quy xả sâu</name>
+</item>
+
+<item>
+	<id>1338</id>
+	<name>Ắc quy lithi</name>
+</item>
+
+<item>
+	<id>1339</id>
+	<name>Công tắc ngắt ắc quy</name>
+</item>
+
+<item>
+	<id>1340</id>
+	<name>Kẹp đầu ắc quy</name>
+</item>
+
+<item>
+	<id>1341</id>
+	<name>Dây cáp ắc quy</name>
+</item>
+
+<item>
+	<id>1342</id>
+	<name>Mạch cân bằng pin</name>
+</item>
+
+<item>
+	<id>1343</id>
+	<name>Vôn kế gắn bảng điều khiển</name>
+</item>
+
+<item>
+	<id>1344</id>
+	<name>Tỷ trọng kế ắc quy</name>
+</item>
+
+<item>
+	<id>1345</id>
+	<name>Tua-bin gió nhỏ gọn</name>
+</item>
+
+<item>
+	<id>1346</id>
+	<name>Tua-bin nước siêu nhỏ</name>
+</item>
+
+<item>
+	<id>1347</id>
+	<name>Máy phát điện quay tay</name>
+</item>
+
+<item>
+	<id>1348</id>
+	<name>Mô-đun nhiệt</name>
+</item>
+
+<item>
+	<id>1349</id>
+	<name>Máy phát điện đạp chân</name>
+</item>
+
+<item>
+	<id>1350</id>
+	<name>Đề giật nổ máy</name>
+</item>
+
+<item>
+	<id>1351</id>
+	<name>Mô-đun điều áp</name>
+</item>
+
+<item>
+	<id>1352</id>
+	<name>Chổi than mô tơ</name>
+</item>
+
+<item>
+	<id>1353</id>
+	<name>Cuộn dây điện nối dài</name>
+</item>
+
+<item>
+	<id>1354</id>
+	<name>Ổ cắm điện ngoài trời</name>
+</item>
+
+<item>
+	<id>1355</id>
+	<name>Ổ cắm chống nước</name>
+</item>
+
+<item>
+	<id>1356</id>
+	<name>Cầu đấu dây điện</name>
+</item>
+
+<item>
+	<id>1357</id>
+	<name>Hộp đầu cốt bấm dây</name>
+</item>
+
+<item>
+	<id>1358</id>
+	<name>Bộ ốc siết cáp</name>
+</item>
+
+<item>
+	<id>1359</id>
+	<name>Ống co nhiệt</name>
+</item>
+
+<item>
+	<id>1360</id>
+	<name>Ống cong luồn dây điện</name>
+</item>
+
+<item>
+	<id>1361</id>
+	<name>Đèn LED ngoài trời</name>
+</item>
+
+<item>
+	<id>1362</id>
+	<name>Đèn lồng năng lượng mặt trời</name>
+</item>
+
+<item>
+	<id>1363</id>
+	<name>Cảm biến chuyển động</name>
+</item>
+
+<item>
+	<id>1364</id>
+	<name>Cảm biến quang điện</name>
+</item>
+
+<item>
+	<id>1365</id>
+	<name>Công tắc hẹn giờ</name>
+</item>
+
+<item>
+	<id>1366</id>
+	<name>Công tắc phao</name>
+</item>
+
+<item>
+	<id>1367</id>
+	<name>Công tắc cảm biến nhiệt</name>
+</item>
+
+<item>
+	<id>1368</id>
+	<name>Tủ điện</name>
+</item>
+
+<item>
+	<id>1369</id>
+	<name>Máy bơm chìm</name>
+</item>
+
+<item>
+	<id>1370</id>
+	<name>Máy bơm màng</name>
+</item>
+
+<item>
+	<id>1371</id>
+	<name>Bộ lọc cặn</name>
+</item>
+
+<item>
+	<id>1372</id>
+	<name>Lõi lọc cặn</name>
+</item>
+
+<item>
+	<id>1373</id>
+	<name>Lõi lọc nước sứ</name>
+</item>
+
+<item>
+	<id>1374</id>
+	<name>Ống chuyển hướng nước mưa</name>
+</item>
+
+<item>
+	<id>1375</id>
+	<name>Đầu tưới nhỏ giọt</name>
+</item>
+
+<item>
+	<id>1376</id>
+	<name>Khớp nối nhanh ống nước</name>
+</item>
+
+<item>
+	<id>1377</id>
+	<name>Ăng-ten</name>
+</item>
+
+<item>
+	<id>1378</id>
+	<name>Cáp đồng trục</name>
+</item>
+
+<item>
+	<id>1379</id>
+	<name>Bộ cấp nguồn PoE</name>
+</item>
+
+<item>
+	<id>1380</id>
+	<name>Switch LAN</name>
+</item>
+
+<item>
+	<id>1381</id>
+	<name>Cục phát wifi</name>
+</item>
+
+<item>
+	<id>1382</id>
+	<name>Thanh gia nhiệt bằng gốm</name>
+</item>
+
+<item>
+	<id>1383</id>
+	<name>Điện trở công suất</name>
+</item>
+
+<item>
+	<id>1384</id>
+	<name>Tản nhiệt đồng</name>
+</item>
+
+<item>
+	<id>1385</id>
+	<name>Chìa đỏ</name>
+</item>
+
+<item>
+	<id>1386</id>
+	<name>Chìa xanh dương</name>
+</item>
+
+<item>
+	<id>1387</id>
+	<name>Chìa xanh lá</name>
+</item>
+
+<item>
+	<id>1388</id>
+	<name>Chìa vàng</name>
+</item>
+
+<item>
+	<id>1389</id>
+	<name>Chìa cam</name>
+</item>
+
+<item>
+	<id>1390</id>
+	<name>Chìa trắng</name>
+</item>
+
+<item>
+	<id>1391</id>
+	<name>Chìa tím</name>
+</item>
+
+<item>
+	<id>1392</id>
+	<name>Chìa đen</name>
+</item>
+
+<item>
+	<id>1393</id>
+	<name>Chìa rỉ sét</name>
+</item>
+</list>

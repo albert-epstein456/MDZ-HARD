@@ -1,0 +1,960 @@
+Thuyền
+Boongke
+Rời ngay
+Đóng ngay
+Mở ngay
+Số phút cthể lên thuyền trước khi thuyền rời
+Số phút khí độc lan rộng khi đóng
+Số phút boongke đc mở
+Số phút giữa các lần mở boongke
+Trở lại đảo {0}: như lúc rời đi
+Chuyến này đã bị hủy
+Thuyền đến đảo {0} đã rời đi {1} phút trước
+Thuyền đến đảo {0} sẽ rời đi sau {1} giây
+Thuyền đến đảo {0} sẽ rời đi sau {1} phút
+Khí độc kìa! Chạy đi các cháu ơi!
+Boongke đã bị đóng. Sẽ đc mở sau {0} phút.
+Boongke đã bị đóng
+Boongke sẽ đc niêm phong khi mọi người đã ra ngoài
+Boongke đã bị niêm phong. Mở lại sau {0} phút
+Boongke đang đóng, có khí độc tràn vào. Hãy ra ngoài ngay!
+Boongke sẽ đóng sau {0} phút. Hãy ra ngoài trước khi khí độc tràn vào
+Boongke đã mở. Bạn có {0} phút để vào
+Boongke sẽ mở sau {0} phút
+Ban {0}?
+chưa ai bị ăn đòn cả.....
+ban IP
+ban
+kick
+report
+có dấu hiệu
+- phát hiện hack
+Anti-cheat: {0} - {1}
+Anti-cheat
+{0} đã lên thuyền: mọi người cùng đến đảo {1}
+Máy chủ đang ở đảo {0}: đang phóng đến đó
+Multiplayer
+Nhân vật
+Lưu/Tải saves
+Tên
+DS Máy chủ
+KN Trực tiếp
+Host
+Máy chủ trên mạng của bạn
+Danh sách trực tuyến
+Mật khẩu
+Làm mới
+Vào
+Địa chỉ máy chủ (IP, tên relay server, phòng p2p - cổng mặc định là 7777 đối với LAN)
+Người chơi cùng mạng Wi-Fi cthể thấy server, sdụng cái này cho PC hub hoặc internet.
+Tên
+Số người chơi tối đa
+Hiển thị trên mạng LAN
+Thế giới mới
+Tiếp tục thế giới đã lưu
+Khỏi động
+Chế độ \"Thông thường\" (hồi sinh ở bờ Tây) luôn đc bật sẵn ở multiplayer.
+Số người chơi: {0}
+Ping: {0} ms
+Đang tìm kiếm máy chủ...
+Việc tìm kiếm mạng LAN cần phải có một ứng dụng Android riêng biệt, hãy vào mục KN Trực tiếp hoặc danh sách trực tuyến.
+Đang tải thế giới...
+gần đây: {0}
+Internet
+bị khóa
+Seed
+.....
+Đang kết nối...
+Đang khởi động máy chủ...
+Đã ngắt kết nối
+Lỗi
+Đang kết nối với máy chủ...
+Đã kết nối. Đang chờ load thế giới...
+Đang tải thế giới: {0} %
+Đang tải thế giới...
+Đang xây dựng địa hình, đồng bộ: {0} đối tượng...
+Đồng bộ hóa với máy chủ
+Bạn đang ở trong thế giới
+ko thể truy cập máy chủ. Kiểm tra địa chỉ và máy chủ đang chạy.
+Máy chủ ko phản hồi kịp thời.
+Kết nối đến máy chủ bị mất.
+ko có địa chỉ máy chủ.
+Máy chủ đã đầy.
+Mật khẩu sai.
+ko có ai ở máy chủ này.
+Một máy chủ đã chạy trên hub này.
+Phiên bản của trò chơi này ko khớp với máy chủ.
+Máy chủ ko chấp nhận trò chơi này.
+Bạn bị ban từ máy chủ này.
+Bạn đã bị kick khỏi máy chủ.
+Đã ngắt kết nối: Game này đã gửi đến máy chủ quá nhiều dữ liệu (chống tấn công ngập lụt).
+Host kết thúc trò chơi.
+Máy chủ đã ngừng phản hồi.
+ko thể tải xuống thế giới này.
+ko thể tải thế giới của máy chủ: nó bị hỏng hoặc ko phải là thế giới.
+Máy chủ chưa bắt đầu một thế giới. Hãy thử lại khi host đang trong trò chơi.
+ko thể khởi động máy chủ trên thiết bị này.
+ko thể truy cập máy chủ riêng của thiết bị này. Trên PC, hãy khởi động chương trình máy chủ.
+ko thể sdụng mic.
+Đã xảy ra lỗi.
+Sự cố kết nối
+Lỗi E{0}
+OK
+Đóng
+Toàn chat
+Lân cận
+Team
+Người chơi
+Gửi
+[Lân cận]
+[Đội]
+Nói j đi bạn!
+Mời
+Tắt tiếng
+Tham gia nhóm của {0}
+Từ chối
+Rời tim
+Hiển thị người chơi trên bản đồ
+A đê min
+Emote
+Kí hiệu
+Micrô
+Giọng người khác
+Bật - người chơi lân cận cthể nghe thấy bạn
+Bật - bạn nghe thấy người khác
+Tắt
+Đã tắt tiếng
+Bị chặn - cho phép micrô
+Bạn đã ngỏm
+Chết vì:
+Thời gian sống sót
+Unknown
+{0} phút {1} giây
+Hồi sinh tại
+bờ Tây
+Hồi trinh
+Điểm respawn {0}
+ - sẵn sàng sau {0} giây
+Tự động hồi sinh ở bờ Tây sau {0} giây
+Bị giết bởi {0}
+Hết máu (bị trúng {0})
+Zombie sấy
+Bị ăn dân chủ
+Bị giết khi uýnh lộn
+Chết đói
+Chết khát
+Chết cóng
+Chảy máu
+Bị tạt axít
+Đã đặt điểm hồi sinh
+Đã hồi trinh ở bờ Tây
+Quay lại điểm hồi sinh của bạn
+Giường
+Giường của {0}
+Spawnpoint của bạn là ở đây
+ko phải điểm hồi sinh của bạn
+Đổi tên
+Đặt điểm hồi sinh
+Bỏ đặt điểm hồi sinh
+Đổi tên giường
+Đã đặt điểm hồi sinh ở giường
+Đã xóa điểm hồi sinh
+Giường này ko phải của bạn :)
+Tên người chơi
+Lưu
+Đã lưu
+Người chơi khác cthể nhìn thấy tên này ở MP
+Tải
+Xóa
+Xuất
+Nhập
+Lưu
+\"-----
+----->
+Số save: {0}
+ko thể {0}: {1}
+nhập
+xuất
+lưu
+tải
+xóa
+Hãy chọn save game để xóa.
+đang bận - xin hãy thử lại trong giây lát
+đã nhập \"{0}\"
+seed {0}
+đã lưu \"{0}\"
+đã tải \"{0}\"
+đã xóa \"{0}\"
+đã xuất {0}
+ko đọc đc file này
+[auto]
+[file]
+Thế giới hiện tại: {0}
+ko có seed (save \" 2.3.5)
+ko có thế giới đc lưu
+ko thể mở kho save
+kho save thất bại
+file đó kết thúc sớm - đó là một bản save chưa hoàn chỉnh
+file đó ko phải save game
+save đấy ko có thế giới
+save đấy bay màu r :(
+thế giới đó ko phải là của MiniDayZ+
+việc ghi đã thất bại
+file này đc ghi rất ngắn
+thiết bị này ko cho phép ghi file
+ko thể ghi file ở đây
+chưa có thế giới nào đc lưu - hãy tạo nó trước
+chọn slot của
+slot đó đã bay màu
+{0} đã vào game
+{0} đã rời game
+Bạn ko phải là a đê min
+{0} mời bạn vào team. Hãy mở danh sách người chơi để phản hồi
+{0} đã tham gia team của {1}
+{0} bị ăn ban và chim cút
+{0} đã bị kick: {1}
+{0} đã bị kick
+{0} đã bị ban: {1}
+{0} đã ăn ban
+Bạn giờ là admin ({0})
+Bạn bị tước quyền admin
+{0} đã tele bạn đến họ
+Bạn bất tử ({0})
+Bạn giờ hết bất tử
+{0} đã đưa cho bạn ({1})
+Bây giờ là {0} ({1})
+ĐÃ BẬT PVP
+ĐÃ TẮT PVP
+Quy tắc thế giới đã thay đổi ({0})
+Kit sinh tồn khởi đầu của bạn đã đc spawn ở dưới chân bạn
+Đã lưu thế giới
+Chậm lại: quá nhiều tin nhắn
+Đã gửi lời mời tới {0}
+Bạn ko ở trong một team
+ko phải là admin trong phiên này.
+Người chơi ({0})
+(admin)
+Tele đến
+Tele tới bạn
+Hồi
+Bật godmode
+Tắt godmode
+Kick
+Ban
+Ban IP
+OP
+DE-OP
+Vật phẩm
+tìm
+vào bạn
+đến {0}
+ko tìm thấy
+đang tải danh sách...
+độ bền:
+Triệu hồi
+Thêm vào kit khởi đầu
+Xe cộ (bên cạnh bạn)
+NPC (bên cạnh bạn)
+Thế giới
+thời gian
+Đặt
+thông báo tới mọi người
+Kit khởi đầu (dành cho người mới)
+Bật kit
+sau khi chết - 
+trống - chọn một mục ở trên, sau đó bấm vào \"Thêm vào kit\"
+Blacklist
+chưa ai bị cấm cả....
+Gỡ ban
+Gỡ ban IP
+Gamerule
+theo mặc định
+bật
+tắt
+Kick {0} - lý do (không cần thiết):
+Ban {0} - lý do (không cần thiết):
+Đồ bền vô hạn
+Stack ko giới hạn
+x2 giới hạn trạng thái
+Zombie mạnh hơn
+Trăng máu
+NPC bắn tùm lum
+Trao đổi tương xứng
+Kho đồ xuyên ko
+Chế độ xây dựng
+Cửa hàng XP
+Zombie
+Zombie chạy nhanh
+Zombie lính
+Zombie cảnh sát
+Zombie hét
+Zombie Altyn
+Zombie vest CBRN
+Sói
+Gấu
+Hươu
+Thỏ
+Gà
+Lợn
+Đang vào thế giới
+Bắt đầu sau {0} s
+Vào ngay
+Bạn đc bảo vệ cho đến khi bạn vào game
+Đang gửi đồ cho bạn ({0} / {1})
+Trang bị khởi đầu: {0} / {1} đã đc spawn
+Trang bị khởi đầu của bạn đã đc spawn ({0} vật)
+Máy chủ đã đầy - bạn ở vị trí thứ {0} trong hàng đợi
+Đảo {0}
+Bản đồ lớn
+Bản đồ bình thường
+Giờ onl: {0}
+Chủ server: {0}
+{0} đang chờ
+Máy chủ chuyên dụng
+Vtrí người chơi ở bản đồ
+Hiện người chơi
+Mọi người đều nhìn thấy người chơi trên bản đồ
+Khi host máy chủ > 20 người, bạn cần PC và mạng khỏe
+Đông Nam Á
+Đông Á
+Nam Á
+Trung Đông
+Nam Mỹ
+Bắc Mỹ
+Châu Âu
+Châu Phi
+Châu Đại Dương
+Châu Á
+Tự động đánh:
+Ghép phím PC
+Tiến
+Lùi
+Di trái
+Di phải
+Bắn súng
+Mở kho đồ
+Ngắm bắn
+Đi khẽ
+Mở bản đồ
+Menu tùy chọn
+Mở cửa số nhân vật
+Chuyển vũ khí
+Nạp đạn / bắn phụ
+Tương tác
+Nhặt đồ / vào xe
+Xuống xe
+Đánh cận chiến
+Tự động ngắm
+Đi ngủ
+Mở chat
+Phóng to map
+Thu nhỏ map
+<----
+----->
+Reset
+Quay lại
+Nhấn một phím để đặt. Bấm ESC để hủy.
+Chọn một hành động, sau đó nhấn phím.
+Gây dmg cho team
+BẬT
+TẮT
+CREDIT
+Modder
+Những người đóng góp khác
+Artist
+Đặc biệt cảm ơn
+Tuyên bố miễn trừ trách nhiệm
+Fog-of-war
+Hạn chế tầm nhìn
+Độ tối tầm nhìn
+Khoảng cách tầm nhìn
+ko thể chỉnh cấu hình chủ do server đã đặt.
+Khi ngắm, tầm nhìn sẽ phụ thuộc vào vũ khí và phụ kiện đi kèm.
+Cài đặt cá nhân của bạn sẽ đc khôi phục khi rời máy chủ.
+Tên đã có người dùng
+Đã có người chơi có tên là {0}. Tên của bạn sẽ là {1}.
+Phiên bản game khác: {0}
+Cấm lên đảo khác
+Cấm vào boongke
+Khóa boongke
+Máy chủ đã tạm thời cấm việc di chuyển giữa các đảo.
+Máy chủ tạm thời đã đóng các boongke.
+Chỗ {0}/{1}
+Đảo
+Giữ đồ khi chết
+• Giữ trang bị khi hồi sinh
+Trang bị và vật phẩm sẽ theo bạn khi bạn hồi sinh.
+Giới hạn số NPC mỗi khu vực
+Giới hạn số xe (0 = ko giới hạn)
+Đã trong team
+Phong cách team
+Màu
+Thẻ clan
+Hê lô!
+Chỉ admin mới cthể đổi đc màu team và thẻ clan.
+Tin nhắn của team bạn trong kênh chung dùng màu này.
+Bạn: {0}
+{0} đã ở trong team
+Bạn đã ở trong team. Hãy rời team trước
+Chỉ admin mới cthể đổi đc màu team và thẻ clan
+ko
+Đỏ
+Cam
+Vàng
+Xanh chanh
+Xanh lá
+Xanh lơ
+Xanh dương
+Tím
+Hồng
+Xám
+Thang máy boongke
+Có vẻ như nó đã hỏng và gỉ sét. Tôi ko thể vào.
+Trực thăng
+Liên lạc đã hỏng, ko có ai để liên hệ. Tôi ko thể đi xa hơn.
+Lưới bản đồ
+Đường
+Tọa độ
+Lệnh ko xác định {0}. Gõ /help
+Lệnh: /leaderboards (xem top 3 kill), /server (xem thông tin máy chủ này)
+Chưa có một kill nào
+Top kill
+{0} - {1} kill
+Máy chủ: {0}
+Người chơi: {0} / {1}
+PvP: bật
+PvP: tắt
+Độ khó: {0}
+Đảo {0}, ngày {1}
+Đã online {0} phút
+Phiên bản: {0}
+Bảng xếp hạng
+Người chơi
+Kill / Death
+Kill (PVP) / Death
+ngoại tuyến
+Thành viên
+Thành viên team
+Xin gia nhập
+Đang xin gia nhập
+Tuyển
+Đặt làm admin
+Đặt làm trưởng nhóm
+Loại
+Chấp nhận
+Tộc trưởng
+Thành viên
+Số lượng vị trí:
+Địa điểm: chạm để chọn x1 đến x4 (x2 cân bằng, x4 nhiều như bản 32x32 cổ điển).
+Chỉ trưởng nhóm hoặc admin của team mới mời đc người chơi
+Bạn đã xin gia nhập team của {0}
+{0} mời vào team của bạn: mở Đội để trả lời
+Chỉ trưởng team hoặc admin của team mới làm đc
+Yêu cầu gia nhập team của {0} đã bị từ chối
+Admin chỉ cthể loại bỏ thành viên
+Bạn đã bị đá khỏi team
+Chỉ trưởng nhóm mới làm đc
+{0} giờ là trưởng nhóm
+Người mới cthể mang theo nhân vật từ chế độ chơi đơn
+Voice chat (người chơi gần bạn nghe thấy)
+Đang tải thế giới
+Đang ngủ
+Đang nghỉ. Thế giới vẫn đang quay...
+ko tìm thấy máy chủ. Làm mới hoặc dùng KN Trực tiếp để vào bằng địa chỉ.
+PvP
+Xây cổng
+Khóa cổng
+Khóa số
+Đặt mã 4 chữ số
+Nhập mã
+Đặt mã
+Mở khóa
+Gỡ khóa
+Hủy
+Sai mã.
+Nhập sai quá nhiều lần. Xin thử lại sau một phút.
+Đã lắp khóa.
+Đã mở khóa.
+Đã gỡ khóa.
+Cổng đã bị khóa.
+Cổng này có khóa.
+Đứng cạnh một cổng đang đóng chưa có khóa để lắp.
+Vui lòng chờ...
+Nhấc thùng
+Lều đã bị khóa. Hãy gỡ khóa trước.
+Phá khóa
+Dựng cờ
+Chế cột cờ
+Đứng cạnh cổng bị khóa, cửa lều hoặc cửa nhà đang đóng để phá.
+Đây là lãnh thổ của người chơi khác. Hãy xin phép chủ ở cột cờ của họ.
+Đã hạ cột cờ.
+Đã hạ cờ.
+Dùng 3 mảnh giẻ để treo cờ. Hạ cột bằng xẻng hoặc cuốc.
+Đã treo cờ.
+Đã hỏi chủ. Bạn cthể xây ở đây khi họ cho phép.
+Chưa ai xây ở đây. Hãy treo cờ bằng cách treo 3 mảnh giẻ tại cây cột.
+Đã phá khóa!
+Ổ khóa vẫn chắc.
+Gãy!
+Cửa này đã bị khóa.
+Đã khóa cửa.
+Đã mở khóa cửa.
+Cánh cửa đã bung ra.
+{0} xin xây ở cột cờ của bạn. Dùng cột cờ của bạn để cho phép.
+đc phép xây ở cột cờ của bạn: {0}
+Nhuộm cờ
+Đứng cạnh cột cờ để nhuộm.
+Treo cờ
+Đứng cạnh cột cờ chưa có cờ. Một lá cờ cần 3 mảnh giẻ.
+Nhấn giữ nút để hạ cờ.
+Nhấn giữ nút để hạ cột cờ.
+Đã lấy nước từ thùng phuy.
+Đặt thùng phuy
+Đóng nắp
+Lấy nó ra khỏi thùng để chế tạo.
+Kích cỡ giao diện (%)
+Cột cờ của {0}
+Vùng xây dựng: {0} m quanh cột cờ (vòng tròn trên mặt đất).
+Đang xin xây:
+ko ai xin.
+Cho phép
+Từ chối
+đc phép xây:
+Chỉ bạn, team của bạn và admin.
+Đội của bạn và admin máy chủ luôn cthể xây ở đây.
+Bạn đc xây ở đây.
+Đã xin. Đang chờ {0} cho phép.
+Bạn ko đc xây ở đây.
+Xin xây
+{0} đã cho phép bạn xây ở cột cờ của họ.
+{0} ko cho phép bạn xây ở cột cờ của họ.
+Cấm thuyền quay về đảo khi đến đảo phóng xạ
+Có gì mới
+ko hiện lại
+Bản này ko có nhật ký thay đổi.
+Nhật ký thay đổi
+Tiếp tục chơi đơn
+Tin tức
+Tiếp tục MP
+Đã bật
+Đã tắt
+Nâng cấp
+Chuyển đồ đã đc nâng cấp tối đa.
+Đã nâng cấp chuyển đồ: cấp {0}, {1} ô.
+Cấp {0} của chuyển đồ cần {1} điểm.
++{0} XP
+Tank
+Zombie nhảy
+Động vật
+Cướp
+Người sống sót
+Bộ đàm team
+Tắt raid (C-4, bom xăng, chiếm cột cờ)
+{0} đang chiếm cột cờ của bạn!
+Đã dừng chiếm cột cờ. Hãy ở trong phạm vi {0} m.
+Đã dừng chiếm cột cờ. Chủ hoặc team của họ đã quay lại.
+Bạn đã ngăn {0} chiếm cột cờ của bạn.
+Bạn đã chiếm đc cờ.
+{0} đã chiếm cột cờ của bạn.
+{0} đang chiếm cột cờ này.
+Chiếm
+Đang chiếm cột cờ. Hãy ở gần trong {0} giây.
+Cột cờ đó giờ là của bạn.
+Cột cờ này thuộc về team của bạn.
+Đã có người đang chiếm cột cờ này.
+Chủ hoặc team của họ đang ở gần: bạn chưa thể chiếm lúc này.
+Máy chủ này đã tắt raid.
+Quá xa cột cờ.
+Hãy ở trong phạm vi {0} m quanh cột cờ trong {1} giây.
+Chủ hoặc team của họ ở gần sẽ ngăn việc này.
+{0} muốn lên thang máy của boong-ke để đến đảo {1}. Hãy bỏ phiếu đồng ý hoặc ko
+Thang máy đã hoạt động: đã đưa mọi người đến đảo {0}
+Mở hộp bỏ phiếu đi đến đảo tiếp theo qua thang máy (cả sau đảo 6)
+ko phản hồi
+{0} muốn sang đảo {1}. Hãy bỏ phiếu đồng ý hoặc ko
+{0} muốn đi đến đảo {1}
+Đồng ý {0} / ko {1} trên {2} người chơi, {3} giây
+Đồng ý
+ko
+Đã thất bại: {0} đồng ý, {1} ko
+Đã thông qua: {0} đồng ý, {1} ko
+/yes hoặc /no để bỏ phiếu việc sang đảo
+Hiện ko có cuộc bỏ phiếu nào
+Bỏ phiếu sang đảo
+Khu vực cấm xây trên đảo này: {0}
+Bản game của bạn khác bản của server. Về update game đi bạn.
+{0} dùng bản game khác so với server: đã bị đá và nhắc cập nhật
+ko đc xây ở đây: máy chủ đã đặt nơi này là khu vực ban xây.
+Xóa vật phẩm trên đất: số phút trước khi xóa vật phẩm trên đất (0 = ko bao giờ)
+Số phút trước khi làm mới hộp đồ khi ko người chơi ở gần (0 = ko bao giờ)
+Đang đi theo
+Đang đứng
+Tất cả đi theo
+Tất cả đứng
+Đưa vũ khí
+Cầm một khẩu súng trên tay để đưa nó.
+Đồng đội bạn ko thể xài đc thứ này.
+{0} đã nhận vũ khí.
+C-4 và bom xăng cũng cthể phá tường, lều và các công trình khác trong chế độ đột kích (tắt = chỉ cổng và cửa)
+bắc
+đông bắc
+đông
+đông nam
+nam
+tây nam
+tây
+tây bắc
+Hãy dựng cột cờ để căn cứ của bạn ko bị xuống cấp.
+Thuyền về đảo chính đang cách bạn {0} m về phía {1}.
+Nó đã đc đánh dấu trên bản đồ.
+Dựng cổng gỗ
+Dựng cổng kim loại
+Đặt thùng xanh lá
+Đặt thùng xanh dương
+Dựng cột cờ
+Tự động lưu
+Bản lưu nhanh
+Lưu nhanh
+Tải nhanh
+Chạm lần nữa để load
+Đang tải...
+Đang lưu...
+Chưa có bản lưu.
+Chạm nút Tải nhanh lần nữa để tải bản lưu nhanh.
+Đã lưu: 
+Thế giới này chưa có bản lưu tự động nào hết.
+Tách
+Chia nửa
+Đã lưu Game thủ thành - vòng 
+THỦ THÀNH
+Hãy giữ pháo đài bao cát này trước các đợt tấn công của Zombie.
+Game sẽ lưu sau mỗi khi hoàn thành mỗi vòng.
+Sẽ xóa đồ dưới đất sau: 
+Từng vòng
+Mỗi 5 vòng
+Chỉ vật bên ngoài bao cát
+Chiến thôi!
+Tiếp tục: vòng 
+------------------
+Phương thức:
+LAN
+Online (P2P)
+SV Riêng
+Hãy nhập địa chỉ relay để vào máy chủ hoặc tên phòng để vào phòng P2P.
+Gần đây
+P2P
+Chưa có máy chủ đã vào gần đây.
+Hiện ko có phòng P2P nào, hãy tạo một phòng: Máy chủ > Phương thức: Trực tuyến (P2P).
+Tìm kiếm...
+ko có kết quả.
+Đã có một thế giới máy chủ đã đc lưu trước đó.
+Khởi động server này mới sẽ xóa file server trước đó.
+Ván game chơi đơn của bạn sẽ ko bị ảnh hưởng.
+Bắt đầu thế giới mới
+Tiếp tục SV trước
+Ngoại tuyến
+Chế độ nhiều người chơi đã bị tắt trong phần cài đặt.
+"Server này chạy bản quá cũ. Hãy nhờ chủ server cập nhật.
+Bạn ko thể tháo dỡ ở đây là lãnh thổ của người chơi khác.
+Cướp: đi theo
+Cướp: ở lại
+Túi đồ: {0}
+Đang mặc / trên tay
+đang hỏi trò chơi của người chơi...
+ko ở trong thế giới này
+Xóa vật phẩm này ư?
+{0} đã cho một vật phẩm trong túi bạn bay màu
+trống
+Súng trường
+Súng lục
+Nút cận chiến
+Mũ bảo hiểm
+Ba lô
+Áo vest
+Áo
+Quần
+Quan sát
+Tắt quan sát
+{0} muốn qua cầu lên đảo {1}. Hãy bỏ phiếu có hoặc ko
+Mọi người hãy lên cầu để đến đảo {0}
+{0} đã đến cuối cây cầu
+ko còn ai trên cầu. Chuyến này đã bị hủy
+Đã qua cầu. Mọi người đều đến đảo {0}
+Bạn đã đến cuối cầu. Đang chờ những người khác...
+Đang vào thế giới
+Đang đồng bộ thế giới với chủ phòng: địa điểm {0} / {1}, mặt đất {2} / {3}, vật thể {4}
+{0} muốn qua cầu đến đảo {1}
+Nút bắn
+Khóa số điện tử
+Hãy đặt mã mới từ 4 đến 6 chữ số
+Hãy nhập mật mã từ 4-6 chữ số.
+Xây tường có cửa sổ
+Mở cửa sổ từ bên trong.
+Cổng sẽ mở theo hướng mũi tên vàng.
+Mũi tên vàng đang chỉ vào phía bên trong.
+Mã khách
+Đặt mã khách
+ko có mã khách
+Hãy nhập mã khách từ 4 đến 6 chữ số
+Đã đặt mã khách.
+Đã bỏ mã khách.
+Mã khách ko thể crack đc ổ khóa này.
+Chỉ mã của chủ khóa mới đặt đc mã khách.
+XIN VUI LONG THU LAI SAU
+Pin
+Đã lắp pin vào ổ khóa mã:
+Đã sửa:
+Nó ko bị hỏng.
+Hãy chờ một chút.
+Bạn cần một đống gỗ để sửa.
+Bạn cần một tấm kim loại để sửa.
+Chỉ chủ khóa hoặc member của đội chủ khóa mới thay đc pin.
+Nút chạy nhanh
+Chạy nhanh
+Cần ngắm
+Kéo để bắn
+Xây mái
+ko thể tháo mái ở đây.
+Đang tuần tra
+Hãy đứng xa hơn để giao việc tuần tra.
+Bạn canh dùm chỗ này cho tôi nha.
+Bọn cướp đang tiến công đến căn cứ của bạn!
+Bọn cướp đã chết.
+Hãy vào trong lều để thu dọn nó.
+Bọn cướp đã đột nhập vào căn cứ của bạn!
+Một tên cướp đã luộc đồ của bạn. Hãy giết nó để lấy lại đồ!
+Bạn đã lấy lại đồ từ tên cướp.
+Một tên cướp đã tẩu thoát thành công với đồ của bạn.
+Đm bú đậm luôn!
+Cảm ơn nhé thằng lồn! Thân ái chào tạm biệt
+Ngắm thủ công
+Camera theo hướng ngắm
+Bọn cướp đã chim cút cùng đồ của bạn.
+Bọn cướp đã rời đi.
+Đi theo
+Đứng yên
+Canh từ vtrị đứng -> đây
+Nhặt đồ gần đây và mang về đây
+Phái đi: 5 phút
+Phái đi: 10 phút
+Phái đi: 20 phút
+Gọi về
+Đặt tên & kí hiệu
+Hãy đứng ra xa vị trí nó đang đứng trước đã.
+Ê bạn, nhặt giúp tôi một số thứ ở kia với.
+Ra chỗ này đi bạn. Có gì chôm được mang về đây nha.
+Đồng đội đang quay về.
+{0} món đồ
+Đang băng bó...
+Bị thương - tìm chỗ nấp
+Đang chiến đấu
+Đang quay về
+Đang nhặt đồ gần đây
+Đã phái đi
+Đỡ hơn rồi.
+Đau quá!
+Từ từ tôi đang về đây.
+Đây bạn!
+Đồng đội
+Biểu tượng
+Đã lưu.
+Trắng
+Ngôi sao
+Trái tim
+Đầu lâu
+Khiên
+Chữ thập
+Lá
+Tia sét
+Vương miện
+Xe này hết chỗ rồi
+Đang đến thế giới của chủ server...
+Thế giới chủ server sẽ đc tạo trước khi có seed thế giới. Hãy tạo thế giới mới trên máy chủ phòng để chơi chung một thế giới
+Thức dậy
+Menu
+Đuổi đi
+Một người sống sót muốn gia nhập cùng bạn.
+Ê ông anh, cho tôi đi với!
+Ờ thế thôi vậy :(
+Tạm biệt ông. Bảo trọng nha.
+Đồng đội đã rời đi. Ở cạnh nó một lúc và nó cthể quay lại.
+Đang kiểm tra cốp xe...
+Khóa rồi... thử phá xem.
+Đéo có gì.
+Game
+Điều khiển
+Ngắm bắn
+Hiển thị
+Cách ngắm
+Cần ngắm
+Vuốt
+Cả hai
+Cài đặt hình ảnh
+Tự ngắm - tắt khóa mục tiêu tự động.
+Trên màn hình cảm ứng: ngắm bằng cần ngắm, vuốt màn hình hoặc cả hai.
+Khi ngắm, góc nhìn sẽ nghiêng theo hướng ngắm nhưng sẽ ko vượt quá tầm bắn của vũ khí.
+Cần ngắm: ngắm bằng nó và bắn bằng nút bắn.
+Kích thước nút và thanh trong trò chơi.
+{0} h {1} p
+{0} s
+Bộ lọc mặt nạ phòng độc còn {0}%, dùng đc khoảng {1} trong khí độc.
+Súng phun lửa còn {0}% xăng, phun đc khoảng {1}.
+Cưa máy còn {0}% xăng, chạy đc khoảng {1}.
+Nhiên liệu còn {0}%.
+Pin còn {0}%, chiếu đc khoảng {1}.
+Giáp sẽ giảm {0} sát thương mỗi đòn.
+ko mặc giáp.
+Áo vest còn {0}%, chặn đc {1} sát thương mỗi đòn.
+Mũ còn {0}%, giờ nó ko thể chặn đc headshot.
+Mũ còn {0}%, giờ headshot sẽ xuyên qua đầu bạn.
+Mũ còn {0}%, chặn đc khoảng {1} lần headshot.
+(bắn vào đầu: chỉ ở độ khó Huyền thoại)
+Xe còn {0}% xăng, lái đc khoảng {1}.
+Tình trạng: {0}%.
+⚠ 64x64: map này siêu to khổng lồ, gấp tận 16 lần map ban đầu và cực kỳ ngốn tài nguyên máy, cần có điện thoại hoặc PC xịn để trải nghiệm.
+Kích thước nút (%)
+Độ mờ nút (%)
+Cần di chuyển
+Nút kho đồ
+Nút bắn
+Nút chuyển vkhí
+Nút tương tác
+Nút nạp đạn
+Tự động ngắm
+Nút ăn
+Nút bắn
+Bấm vào nút cần chỉnh, rồi kéo chỉnh kích thước và độ mờ của nó.
+Căn cứ quân sự {0}
+Sân bay {0}
+Xem xét vật phẩm
+Độ nhạy ngắm
+Dụng cụ của bạn đã hỏng.
+Sửa đồ kim loại bằng búa tạ trên tay.
+Đặt một tấm kim loại bên cạnh, rồi sửa nó bằng búa tạ.
+Bạn cần một đống củi và 2 que gỗ để sửa.
+Công ten nơ
+Thùng rác
+Hộp treo tường
+Tủ kim loại
+Tủ đựng nước (xanh dương)
+Tủ đựng nước (đỏ)
+Tủ đựng nước (xanh lá)
+Máy tính tiền
+Cây nước
+Tủ thấp
+Tủ bếp
+Tủ ngăn kéo
+Tủ quần áo
+Giá sách
+Tủ lạnh
+Tủ chén đôi
+Tủ chén
+Tủ hồ sơ
+Tủ khóa
+Tủ treo tường
+Bàn làm việc
+Dãy tủ khóa
+Bao tải
+Tủ đầu giường
+Tủ khóa quân đội
+Lấy
+Chế độ thường
+Chế độ bắn rút lui
+Chernarus
+Livonia
+Sắp ra mắt
+chọn map
+Chọn độ khó và kỹ năng nhân vật của bạn.
+Chế độ thường: cổ điển, spawn ở một hòn đảo ngẫu nhiên, kích thước tùy chỉnh và seed.
+Chế độ bắn rút lui: map cố dịnh, có bản đồ, nhiệm vụ tìm đường, thu thập trang bị và rút lui an toàn.
+Dùng
+Tháo la bàn
+Bạn đang dùng một la bàn.
+Đang sdụng la bàn, thanh chỉ hướng nằm dưới thanh thể lực. Chạm biểu tượng để tháo.
+Đã tháo la bàn.
+Rương quân sự (xanh lá)
+Rương quân sự (nâu)
+Rương quân sự (đỏ)
+Ngắm bắn kiểu gốc
+"Cách ngắm
+"Bạn cthể chỉnh lại trong phần Cài đặt.
+"Tự động ngắm (gốc)
+"Tự khóa mục tiêu, ấn nút là bắn
+"Thủ công - vuốt
+"Vuốt để ngắm, ấn nút là bắn
+"Thủ công - cần + vuốt
+"Thủ công: cần + vuốt + bắn
+"Di cần hoặc vuốt để ngắm, ấn nút hoặc di cần để bắn
+"Hiện / ẩn nút
+"Bị ẩn
+"Hiện
+"Lưu
+"Nút cúi
+"Nút đổi vũ khí
+"Nút đổi mục tiêu
+"Mục tiêu: người & zombie
+"Mục tiêu: xe cộ
+"Mục tiêu: động vật
+Chế độ tự ngắm mục tiêu
+Ngắm tự động / thủ công
+Ngắm: thủ công
+Ngắm: tự động (chọn mục tiêu bên dưới)
+Tự ngắm: mọi thứ trừ xe cộ
+Bạn vừa rời máy chủ này. Hãy đợi {0} giây trước khi vào lại.
+Đã xóa {0} vật phẩm trên mặt đất
+Có người nào đó đã nhặt nó trước.
+ko thể cạy khóa mã điện tử.
+Cài đặt máy chủ
+Reset
+ADMIN TOOLKIT
+Luật của thế giới bạn. Mọi sự thay đổi sẽ áp dụng ngay cho mọi người chơi.
+Luật cho các thế giới bạn tạo (Multiplayer > Host). Máy chủ riêng sẽ có luật của nó (tool admin).
+Bạn đang chơi trên máy chủ của người khác: chủ phòng và quản trị viên đặt luật.
+Chỉ quản trị viên của phiên này mới đổi đc luật.
+Sao lưu tất cả
+Khôi phục tất cả
+Khôi phục
+Đang đọc dữ liệu ...
+Đang đọc dữ liệu ... {0}
+Đang nén file ...
+Đang lưu tệp...
+Đã lưu tại: {0}
+bảng cơ sở dữ liểu
+bản ghi
+ko thể sao lưu: {0}
+ko thể khôi phục: {0}
+Hãy khôi phục bản sao lưu từ menu chính (hãy rời game trước).
+Đang đọc...
+Đang kiểm tra bản sao lưu...
+Ban muốn khôi phục bản sao lưu lúc {0} này ư? Phiên bản bản sao lưu là 
+Nó sẽ thay thế mọi dữ liệu trong game, sau đó trò chơi khởi động lại.
+Đang ghi...
+Đã khôi phục. Chuẩn bị khởi động lại...
+Bỏ qua: {0}
+tệp đó ko phải .zip
+tệp .zip đó bị hỏng
+tệp .zip đó bị hỏng ({0})
+thiết bị này ko mở đc tệp .zip 
+tệp .zip đó ko phải bản sao lưu trò chơi (\"Sao lưu tất cả\" sẽ tạo ra nó)
+bản sao lưu đó từ phiên bản mới hơn - hãy cập nhật game trước
+ko ghi đc cài đặt: {0}
+Thủ công - vuốt
+Thủ công: cần ngắm
+Thủ công - cần + vuốt
+Trong game, nút chọn mục tiêu sẽ đổi cách ngắm giữa ngắm tự động và thủ công vào bất cứ lúc nào bạn thích.
+Mở server
+Khỏi động
+Thế giới này sẽ đc lưu và trở thành server của bạn.
+Máy chủ khởi động ngay với cài đặt của bạn trong Multiplayer > Host (tên, mật khẩu, số người chơi, LAN hoặc trực tuyến).
+Thế giới server đã lưu trước đó sẽ bị thay thế (sẽ lưu một bản sao). Thế giới một người chơi của bạn ko thay đổi.
+Lưu ý:
+Tính năng này vẫn còn đang trong quá trình thử nghiệm, nên chắc chắn sẽ sảy ra lỗi cthể làm hỏng bản lưu của bạn. Chúng tôi sẽ gỡ bỏ nó nếu vẫn còn lỗi. Hãy dùng tính năng \"Sao lưu tất cả\" / \"Khôi phục tất cả\" để sao lưu, khôi phục mọi dữ liệu như Player UID, thế giới, thành tựu, tiến trình mở khóa, rất hữu ích cho việc trải nghiệm các phiên bản game về sau. - Civert0
+Tôi hiểu
+Phương thức
+ko có
+Đã áp dụng.
+Chỉ có chủ phòng mới đổi đc.
+Tên, mật khẩu và số người tối đa, PVP và gamerule sẽ đc áp dụng ngay lập tức cho những người chơi hiện tại và vào game sau.
+Cách thức vào server cthể đổi sau khi khởi động lại server.
+Adrenaline vẫn còn hiệu lực.
+Adrenaline: chờ {0} giây cho lần tiếp theo.

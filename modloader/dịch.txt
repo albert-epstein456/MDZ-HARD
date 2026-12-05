@@ -1,0 +1,71 @@
+placeholder
+
+item
+desc
+stat
+effect.
+accepted
+recipe
+ingredient
+uses.
+stack
+
+
+update:
+đèn pin gắn dưới nòng -> đèn pin súng trường
+bình tông nước -> bình tông
+phụ kiện magpul -> magpul
+Súng phóng lựu name -> name
+bạt canvas ->  bạt
+Mũ ông già noel -> mũ giáng sinh
+Hộp quà giáng sinh -> Hộp quà
+AK-74 -> AK-74M
+nhìn đêm -> NĐ
+
+heavily modify some desc from original translation
+some are completely reworked
+
+add to english
+attachment compatibility
+backpack
+item conveyor
+
+
+
+
+
+
+
+shorthand
+
+sử dụng -> sdụng
+không -> ko
+được -> đc
+có thể -> cthể
+sát thương -> sthương
+tốc độ -> tđộ
+nhìn đêm -> NĐ (item)
+thiết kế -> tkế
+bảo vệ -> bvệ
+tỉ lệ -> tlệ
+vkhí -> vkhí
+di chuyển -> dchuyển
+
+
+nc+ +6 
+nc đc 10 lần, tối đa 35 ô
+
+
+lv1: 500
+lv2: 800
+lv3: 1100
+lv4: 1400
+lv4: 1700
+
+ini: 6
+lv1: 11
+lv2: 16
+lv3: 21
+lv4: 26
+
+
